@@ -453,6 +453,68 @@
     .print-solutions .pc-table td, .print-solutions .pc-table th { border: 1px solid #666; }
   }
 
+  /* ERG-Lektion */
+  .erg-area-h { margin: 18px 0 8px; font-size: 1.15rem; }
+  .erg-topic p.erg-meta { margin-top: 8px; font-size: 0.8rem; color: var(--accent); font-weight: 600; }
+  .erg-warn { color: var(--warn); }
+  .erg-sens { border: 2px solid var(--danger); background: var(--danger-soft); border-radius: 14px; padding: 12px 16px; margin-bottom: 14px; }
+  .erg-sens p { margin: 6px 0 0; }
+  .erg-plan { display: grid; gap: 8px; }
+  .erg-plan-row { display: grid; grid-template-columns: 44px 1fr; gap: 10px; align-items: start; }
+  .erg-plan-row .m { font-weight: 800; color: var(--accent); font-variant-numeric: tabular-nums; }
+  .erg-step { margin-top: 4px; }
+  .erg-head { font-size: clamp(1.3rem, 3vw, 2.2rem); margin: 4px 0 10px; }
+  .erg-p { font-size: clamp(1.1rem, 2.3vw, 1.6rem); line-height: 1.5; margin: 0 0 12px; }
+  .erg-new { animation: fadeIn 0.4s; }
+  .erg-rules { font-size: clamp(1.1rem, 2.4vw, 1.7rem); line-height: 1.5; margin: 14px 0 0; padding-left: 1.4em; }
+  .erg-rules li { margin-bottom: 10px; }
+  .erg-opts, .erg-cards, .erg-keys { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 16px; }
+  .erg-opts span, .erg-cards span, .erg-keys span { display: inline-flex; align-items: center; gap: 10px; background: var(--surface-2); border: 2px solid var(--border); border-radius: 12px; padding: 8px 14px; font-size: clamp(1rem, 2.2vw, 1.5rem); font-weight: 600; }
+  .erg-opts b, .erg-cards b, .erg-keys b, .erg-sol b { background: var(--accent); color: var(--on-accent); border-radius: 8px; padding: 0 9px; }
+  .erg-items { display: grid; gap: 10px; margin: 6px 0 12px; }
+  .erg-items div { background: var(--surface-2); border-left: 5px solid var(--accent); border-radius: 10px; padding: 10px 14px; font-size: clamp(1rem, 2.1vw, 1.45rem); }
+  .erg-items b { display: block; margin-bottom: 2px; }
+  .erg-qs { margin-top: 14px; background: var(--accent-soft); border-radius: 12px; padding: 10px 16px; font-size: clamp(1rem, 2vw, 1.35rem); }
+  .erg-qs ol { margin: 6px 0 0; }
+  .erg-assign { display: grid; gap: 8px; margin-top: 14px; }
+  .erg-assign-row { display: grid; grid-template-columns: 34px 1fr auto; gap: 12px; align-items: center; background: var(--surface-2); border: 2px solid var(--border); border-radius: 12px; padding: 8px 12px; font-size: clamp(1rem, 2.1vw, 1.45rem); }
+  .erg-assign-row.done { border-color: var(--success); }
+  .erg-assign-row .n { font-weight: 800; color: var(--accent); }
+  .erg-assign-row small { display: block; color: var(--muted); font-size: 0.75em; margin-top: 2px; }
+  .erg-sol { display: inline-flex; gap: 8px; align-items: center; font-weight: 700; color: var(--success); }
+  .erg-lamp { font-size: 1.8rem; }
+  .erg-line { display: grid; grid-template-columns: 1fr auto 1fr; gap: 10px; align-items: stretch; margin: 20px 0 10px; }
+  .erg-line .pole, .erg-corners div { background: var(--accent-soft); border: 2px solid var(--accent); border-radius: 14px; padding: 14px; text-align: center; }
+  .erg-line .pole span, .erg-corners span { display: block; color: var(--muted); font-weight: 700; text-transform: uppercase; font-size: 0.8rem; letter-spacing: 0.05em; }
+  .erg-line .pole b, .erg-corners b { font-size: clamp(1.05rem, 2.3vw, 1.6rem); }
+  .erg-line .mid { align-self: center; color: var(--muted); font-weight: 600; text-align: center; max-width: 160px; }
+  .erg-corners { display: grid; grid-template-columns: repeat(auto-fit, minmax(160px, 1fr)); gap: 10px; margin: 20px 0 10px; }
+  .erg-list { font-size: clamp(1.05rem, 2.3vw, 1.6rem); line-height: 1.45; margin: 12px 0 0; padding-left: 1.5em; }
+  .erg-list li { margin-bottom: 10px; }
+  .erg-fazit { margin-top: 10px; border: 2px dashed var(--accent); border-radius: 12px; padding: 10px 14px; font-size: clamp(1rem, 2.1vw, 1.4rem); font-weight: 600; }
+  .erg-collect { display: grid; grid-template-columns: repeat(var(--cols), 1fr); gap: 12px; margin-top: 12px; }
+  .erg-collect h3 { margin: 0 0 6px; }
+  .erg-collect ul { margin: 0; padding-left: 1.2em; font-size: clamp(1.05rem, 2.3vw, 1.6rem); min-height: 40px; }
+  .erg-collect li { margin-bottom: 6px; }
+  .erg-x { border: 0; background: none; color: var(--muted); margin-left: 8px; font-size: 0.8em; }
+  .erg-add { display: flex; gap: 8px; margin-top: 12px; }
+  .erg-add input, .erg-add select { flex: 1; min-width: 0; padding: 10px 12px; border-radius: 10px; border: 1px solid var(--border); background: var(--input-bg); font-size: 1rem; }
+  .erg-add select { flex: 0 0 auto; }
+  .erg-groups { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 10px; margin: 12px 0; }
+  .erg-group { display: flex; flex-direction: column; align-items: center; gap: 4px; border: 2px solid var(--border); background: var(--card); border-radius: 14px; padding: 12px; }
+  .erg-group b { font-size: 2rem; color: var(--accent); }
+  .erg-group span { font-weight: 700; }
+  .erg-group small { color: var(--muted); }
+  .erg-modal-text p { margin: 0 0 10px; }
+  .erg-exit-lbl { font-weight: 800; color: var(--accent); margin: 0 0 6px; }
+  .erg-timer { margin-top: 14px; }
+  .erg-regie { margin: 12px 0 0; padding: 8px 12px; border-left: 4px solid var(--warn); background: var(--warn-soft); border-radius: 8px; color: var(--text); font-size: 0.92rem; }
+  .erg-regie.off { background: none; border-left-color: transparent; padding: 0; }
+  .erg-nav { display: flex; gap: 10px; margin-top: 14px; position: sticky; bottom: 0; z-index: 5; background: var(--bg); padding: 10px 0 calc(10px + env(safe-area-inset-bottom)); border-top: 1px solid var(--border); }
+  .erg-extra { text-align: left; display: inline-block; font-size: 1.15rem; }
+  .erg-cheat-sol { font-size: 0.9rem; margin-top: 4px; }
+  .quick-erg { width: 100%; margin-top: 10px; }
+
   @media (max-width: 640px) {
     .grid2 { grid-template-columns: 1fr; }
     .opts { grid-template-columns: 1fr; }
@@ -463,6 +525,11 @@
     .phase { grid-template-columns: 40px 1fr; }
     .phase .ph-act { grid-column: 1 / -1; }
     .big-timer .cd-num { min-width: 0; font-size: 2.4rem; }
+    .erg-line { grid-template-columns: 1fr; }
+    .erg-line .mid { max-width: none; }
+    .erg-collect { grid-template-columns: 1fr; }
+    .erg-assign-row { grid-template-columns: 26px 1fr; }
+    .erg-assign-row > :last-child { grid-column: 1 / -1; justify-self: end; }
     .doors { gap: 5px; }
     .door { min-width: 46px; padding: 4px; font-size: 1.1rem; }
   }
@@ -486,6 +553,7 @@
     <div id="continueBox"></div>
 
     <button class="btn btn-big btn-primary quick" data-act="quickOpen">⚡ 45 Minuten – los!<small>Teamquiz und Schätzduell. Nur Beamer nötig, die App leitet Schritt für Schritt an.</small></button>
+    <button class="btn btn-big quick-erg" data-act="openErg">🕊️ ERG-Lektion<small>Thema wählen: Gemeinschaft, Ethik oder Religionen. 45 Minuten, ohne Kopien.</small></button>
 
     <details class="more-box" id="moreBox">
     <summary>Mehr: Klasse, Teams und alle Spiele einzeln</summary>
@@ -521,7 +589,7 @@
     </details>
 
     <p class="privacy">🔒 Die App speichert nur Teamnamen und Punkte auf diesem Gerät, keine Namen von Schülerinnen und Schülern. Sie funktioniert auch offline.</p>
-    <div id="appVersionLabel">v10 · 2026-10-26</div>
+    <div id="appVersionLabel">v11 · 2026-11-09</div>
   </section>
 
   <!-- Lektions-Assistent -->
@@ -844,6 +912,50 @@
     </div>
     <div class="scorebar" data-scorebar id="escScore" hidden></div>
     <div id="escPlayBody"></div>
+  </section>
+
+  <!-- ERG: Themenkatalog -->
+  <section class="view" id="view-ergHome">
+    <div class="topbar">
+      <button class="btn btn-ghost" data-act="back">← Zurück</button>
+      <h1>🕊️ ERG-Lektion</h1>
+    </div>
+    <div class="card">
+      <p style="margin-top:0">Ethik, Religionen, Gemeinschaft: fertige Lektionen von 45 Minuten nach dem ERG-Dossier. Alles läuft über den Beamer, die Wandtafel und ein Blatt Papier, <b>ohne Kopien</b>. Die App führt Schritt für Schritt durch die Lektion.</p>
+      <div class="chips" id="ergAreas"></div>
+    </div>
+    <div id="ergTopics"></div>
+  </section>
+
+  <!-- ERG: Thema im Detail -->
+  <section class="view" id="view-ergDetail">
+    <div class="topbar">
+      <button class="btn btn-ghost" data-act="back">← Themen</button>
+      <h1 id="ergDetTitle">🕊️ ERG</h1>
+    </div>
+    <div id="ergDetBody"></div>
+  </section>
+
+  <!-- ERG: Lektion am Beamer -->
+  <section class="view" id="view-ergPlay">
+    <div class="topbar">
+      <button class="btn btn-ghost" data-act="ergBack">← Übersicht</button>
+      <h2 id="ergPlayTitle">🕊️ ERG</h2>
+      <button class="icon-btn" data-act="ergRegieBtn" aria-label="Regieblatt aufs Handy" title="Regieblatt aufs Handy">📋</button>
+      <button class="icon-btn" data-act="fullscreen" aria-label="Vollbild" data-fs>⛶</button>
+    </div>
+    <div class="phase-steps" id="ergSteps"></div>
+    <div id="ergBody"></div>
+    <div class="erg-nav" id="ergNav"></div>
+  </section>
+
+  <!-- ERG: Gruppentext auf dem iPad der Gruppe (#ergt=…) -->
+  <section class="view" id="view-ergText">
+    <div class="topbar">
+      <h1>📖 Gruppentext</h1>
+      <button class="btn btn-ghost" data-act="ergTextClose">Schliessen</button>
+    </div>
+    <div id="ergTextBody"></div>
   </section>
 
   <!-- Siegerehrung -->
@@ -2016,6 +2128,481 @@ const ESCAPES = [
 const ESC_BY_ID = Object.fromEntries(ESCAPES.map((e) => [e.id, e]));
 
 /* =====================================================================
+   ERG-Lektionen (Ethik, Religionen, Gemeinschaft), nach dem ERG-Dossier (Materialsammlung Okt. 2026).
+   Ohne Kopien: alles am Beamer, SuS notieren auf einem Blatt. Jede Lektion = Folge von Bausteinen (k):
+   regeln, impuls, karten, text, story, zuordnen, ampel, linie, liste, sammeln, runde, reveal, texte, exit.
+   Felder pro Schritt: min (Minuten), t (Titel), regie (Anweisung an die Lehrperson, steht klein am Beamer).
+   Lösungen und Gesprächsimpulse stehen nur im Regieblatt (QR aufs Handy).
+   Neue Themen und Schritte nur ANS ENDE anhängen (Regieblatt-/Text-Links verweisen auf id + Position).
+   ===================================================================== */
+const ERG_AREAS = [
+  { id: "gem", name: "Gemeinschaft", icon: "🤝" },
+  { id: "eth", name: "Ethik", icon: "⚖️" },
+  { id: "rel", name: "Religionen", icon: "🕊️" },
+];
+const ERG_KIND_LABEL = {
+  regeln: "Gesprächsregeln", impuls: "Impuls", karten: "Karten", text: "Kurz-Input", story: "Geschichte", zuordnen: "Zuordnen",
+  ampel: "Ampel", linie: "Positionslinie", liste: "Diskussion in Gruppen", sammeln: "Sammeln", runde: "Präsentation",
+  reveal: "Auflösung", texte: "Gruppentexte", exit: "Exit-Ticket",
+};
+const ERG_HELP = "Hilfe für Kinder und Jugendliche: Telefon 147 (Pro Juventute, rund um die Uhr). Bei Hinweisen auf Gewalt oder grosse Not nach der Lektion das Einzelgespräch suchen und die Schulsozialarbeit beiziehen.";
+
+const ERG_TOPICS = [
+  { id: "freund", area: "gem", icon: "🫂", title: "Was ist ein echter Freund?", dossier: 4,
+    short: "Was macht eine gute Freundschaft aus? Die SuS gewichten Merkmale, lernen die drei Freundschaften nach Aristoteles kennen und führen ein philosophisches Gespräch.",
+    goals: ["Merkmale einer guten Freundschaft nennen und gewichten", "Die drei Arten von Freundschaft nach Aristoteles an Beispielen erklären", "Im Gespräch eine eigene Position begründen"],
+    lp: "ERG.5.3 · ERG.1.1",
+    sens: "SuS ohne enge Freundschaften nicht blossstellen. Niemand muss von eigenen Freundschaften erzählen.",
+    extra: ["Viele Freunde oder ein einziger guter?", "Halten Freundschaften über die Sek hinaus?", "Was ist schlimmer: einen Freund verlieren oder nie einen haben?"],
+    steps: [
+      { k: "regeln", min: 2, t: "So reden wir heute", regie: "Regeln vorlesen. Sie gelten für die ganze Lektion." },
+      { k: "karten", min: 8, t: "Was ist dir am wichtigsten?", letters: true,
+        q: "Was ist dir bei einer Freundin oder einem Freund am wichtigsten?",
+        task: "Schreib die Buchstaben A bis H in deiner Reihenfolge auf ein Blatt (zuerst das Wichtigste). Danach vergleicht ihr zu zweit: Wo seid ihr euch einig?",
+        items: ["ist ehrlich zu mir", "ist lustig", "hat die gleichen Hobbys", "hilft mir, wenn ich Probleme habe", "kann ein Geheimnis behalten", "ist beliebt", "ist immer erreichbar", "sagt mir auch unangenehme Wahrheiten"],
+        regie: "4 Min. allein, 3 Min. zu zweit. Dann Handzeichen: Wer hat «ist beliebt» auf den Plätzen 1 bis 3?",
+        lsg: "Häufig oben: ehrlich, hilft, kann ein Geheimnis behalten. Nachfragen: Warum landen «beliebt» und «immer erreichbar» meist unten?" },
+      { k: "text", min: 4, t: "Drei Arten von Freundschaft", head: "Aristoteles: drei Arten von Freundschaft",
+        paras: ["Schon vor rund 2400 Jahren dachte der griechische Philosoph Aristoteles über Freundschaft nach. Er unterschied drei Arten:"],
+        items: [["Freundschaft aus Nutzen", "Man ist befreundet, weil man etwas voneinander hat, z. B. Hilfe bei den Hausaufgaben. Fällt der Nutzen weg, endet die Freundschaft oft."],
+          ["Freundschaft aus Vergnügen", "Man hat zusammen Spass, z. B. beim Gamen oder im Training. Wenn sich die Interessen ändern, kann sie zu Ende gehen."],
+          ["Freundschaft um des anderen willen", "Man mag den anderen Menschen, so wie er ist, und will, dass es ihm gut geht. Sie hält auch schwierige Zeiten aus. Für Aristoteles die wertvollste, aber auch die seltenste."]],
+        after: "Aristoteles meinte nicht, dass die ersten beiden Arten schlecht sind. Die meisten Freundschaften beginnen sogar so.",
+        regie: "Vorlesen oder von SuS vorlesen lassen." },
+      { k: "zuordnen", min: 5, t: "Welche Freundschaft ist das?", task: "Nutzen, Vergnügen oder um des anderen willen? Zeigt es mit den Fingern: 1, 2 oder 3.",
+        keys: [["1", "Nutzen"], ["2", "Vergnügen"], ["3", "um des anderen willen"]],
+        items: [["Mia und Lou sehen sich nur im Fussballtraining. Seit Lou aufgehört hat, schreiben sie sich nicht mehr.", "2"],
+          ["Ben hilft Ayla beim Umzug, obwohl er keine Zeit hat, weil er weiss, wie gestresst sie ist.", "3"],
+          ["Noah ist mit Tim befreundet, weil Tims Vater ihm eine Schnupperlehre organisieren kann.", "1"],
+          ["Elif besucht ihre Freundin jede Woche im Spital, auch als diese kaum sprechen kann.", "3"]],
+        regie: "Fall vorlesen, alle zeigen gleichzeitig, dann auflösen." },
+      { k: "liste", min: 16, t: "Philosophisches Gespräch", choose: 3,
+        task: "Gruppen à 4–6: Wählt drei Fragen und diskutiert sie nacheinander. Notiert zu jeder Frage eure wichtigsten Gedanken.",
+        points: [["Kann man mit 500 Followern befreundet sein?", "Kontakt, Bekanntschaft und Freundschaft unterscheiden."],
+          ["Muss eine Freundin immer ehrlich sein, auch wenn es weh tut?", "Ehrlichkeit mit Takt: helfen statt verletzen."],
+          ["Kann eine Freundschaft nur aus Spass bestehen?", "Möglich (Vergnügen), oft der Anfang."],
+          ["Können Eltern Freunde sein?", "Nah, aber Verantwortung und Rolle sind anders."],
+          ["Kann man mit jemandem befreundet sein, der ganz andere Meinungen hat?", "Ja, mit Respekt. Gegenmittel zur Filterblase."],
+          ["Kann ein KI-Chatbot ein Freund sein?", "Hört zu, aber Gegenseitigkeit und eigene Gefühle fehlen."],
+          ["Ist eine Freundschaft vorbei, wenn man sich nicht mehr sieht?", "Nicht unbedingt, Nähe ist mehr als Treffen."],
+          ["Darf man Freunde «sammeln»?", "Menge oder Tiefe?"]],
+        regie: "12 Min. in Gruppen, dann bringt jede Gruppe ihre umstrittenste Frage ins Plenum. Nachfragen: «Kannst du ein Beispiel geben?», «Gilt das immer?»" },
+      { k: "exit", min: 6, t: "Meine Definition", q: "Ein echter Freund oder eine echte Freundin ist …", sub: "Schreib einen Satz und ein Beispiel auf dein Blatt.",
+        regie: "3–4 Definitionen vorlesen lassen. Gute Definitionen nennen mehrere Merkmale (Vertrauen, Gegenseitigkeit, Dauer, Ehrlichkeit)." },
+    ] },
+
+  { id: "loyal", area: "gem", icon: "🤐", title: "Loyal oder ehrlich?", dossier: 5,
+    short: "Dilemma «Das Foto im Klassenchat»: Lina weiss, dass ihr bester Freund beim Test geschummelt hat. Soll sie schweigen oder es sagen? Mit Positionslinie und Diskussion in Gruppen.",
+    goals: ["In einer Dilemmageschichte die Werte benennen, die sich widersprechen", "Vor- und Nachteile verschiedener Handlungen abwägen", "Ein eigenes Urteil begründen und andere Meinungen respektieren"],
+    lp: "ERG.2.2 · ERG.2.1",
+    sens: "Schummeln, Druck von Eltern und Angst um die Lehrstelle sind reale Themen. Erzählen SuS eigene Erlebnisse, keine Nachforschungen im Plenum.",
+    extra: ["Was ist der Unterschied zwischen «petzen» und «Hilfe holen»?", "Gibt es Geheimnisse, die man nie verraten darf?", "Wie hätte Arda das Problem anders lösen können?"],
+    steps: [
+      { k: "impuls", min: 3, t: "Einstieg", q: "Würdest du für eine Freundin oder einen Freund lügen?", opts: ["ja, sicher", "eher ja", "eher nein", "nein, nie"],
+        sub: "Handzeichen: 1 bis 4 Finger.", regie: "Alle zeigen gleichzeitig. Keine Begründungen verlangen, nur einen Eindruck sammeln." },
+      { k: "story", min: 7, t: "Das Foto im Klassenchat", head: "Das Foto im Klassenchat",
+        paras: ["Lina und Arda kennen sich seit dem Kindergarten. Sie sitzen nebeneinander, gehen zusammen ins Training und schreiben sich fast jeden Abend. Arda ist für Lina wie ein Bruder.",
+          "Am Donnerstag schreibt die Klasse einen Mathetest. Die Lehrerin, Frau Keller, muss kurz das Zimmer verlassen. Lina sieht, wie Arda sein Handy hervorholt und den Test fotografiert. Am Abend taucht das Foto im Gruppenchat der Parallelklasse auf, die den gleichen Test am nächsten Tag schreibt.",
+          "Frau Keller erfährt davon. Am Montag sagt sie: «Wenn sich die Person nicht bis Freitag meldet, schreiben alle den Test noch einmal, beide Klassen.» Einige verdächtigen Noah, der beim Test hinten allein sass. Noah wird in der Pause angepöbelt.",
+          "Arda erzählt Lina, warum er es getan hat: Seine Mathenote ist knapp. Er hat einen Lehrvertrag in Aussicht, aber der Betrieb will das nächste Zeugnis sehen. Sein Vater habe gedroht, ihm Handy und Ausgang zu streichen, wenn er die Lehrstelle verliert. «Bitte sag niemandem etwas. Du bist meine beste Freundin.»",
+          "Am Donnerstagabend liegt Lina im Bett und denkt nach. Morgen ist Freitag."],
+        ask: "Was soll Lina tun?", regie: "Abschnitt für Abschnitt vorlesen (▸ weiter)." },
+      { k: "linie", min: 5, t: "Positionslinie", q: "Was soll Lina tun?", a: "Lina soll es Frau Keller sagen.", b: "Lina soll schweigen.",
+        regie: "Fensterseite = A, Türseite = B, dazwischen ist alles möglich. 3–4 SuS begründen ihren Standort. Merken, wer wo steht." },
+      { k: "karten", min: 6, t: "Welche Werte prallen aufeinander?", q: "Welche Werte stehen sich in der Geschichte gegenüber?",
+        task: "Zu zweit: Wählt die vier wichtigsten Werte und überlegt bei zwei davon, wo sie in der Geschichte vorkommen. Denkt auch an Noah.",
+        items: ["Ehrlichkeit", "Loyalität (Treue)", "Fairness", "Mitgefühl", "Gerechtigkeit", "Mut", "Gehorsam", "Verantwortung"],
+        regie: "Danach 2–3 Paare kurz berichten lassen.",
+        lsg: "Loyalität (Arda vertraut Lina) gegen Ehrlichkeit, Gerechtigkeit und Fairness (Noah wird verdächtigt, die Klasse bestraft). Mitgefühl, Mut und Verantwortung sind ebenfalls gut vertretbar." },
+      { k: "liste", min: 12, t: "Diskussion in Gruppen", task: "Gruppen à 4–6: Besprecht die Punkte der Reihe nach. Eine Person notiert Stichworte und am Schluss euer Fazit.",
+        points: [["Wer ist von Linas Entscheidung betroffen? Zählt alle Personen auf.", "Lina, Arda, Noah, beide Klassen, Frau Keller, Ardas Familie."],
+          ["Ändert sich etwas, weil Noah zu Unrecht verdächtigt wird?", "Ja: Ein Unschuldiger leidet."],
+          ["Ist eine Freundschaft noch echt, wenn man den anderen verrät? Und wenn man für ihn lügt?", "Gute Freunde sagen auch Unbequemes."],
+          ["Spielt Ardas Grund (Lehrstelle, Druck vom Vater) eine Rolle? Macht er die Tat weniger schlimm?", "Verständlich, aber keine Entschuldigung für die Folgen bei anderen."],
+          ["Gibt es einen dritten Weg?", "Lina sagt Arda: Melde dich bis Freitag selbst. Oder sie geht mit ihm zusammen zu Frau Keller."]],
+        fazit: "Unsere Gruppe findet, Lina sollte …, weil …",
+        regie: "Unterschied klären: Petzen (jemanden schlechtmachen) ist nicht dasselbe wie Hilfe holen (Schaden verhindern)." },
+      { k: "linie", min: 6, t: "Positionslinie 2", second: true, q: "Was soll Lina tun? Und: Hast du deine Meinung geändert?", a: "Lina soll es Frau Keller sagen.", b: "Lina soll schweigen.",
+        regie: "Gruppen sagen ihr Fazit (je max. 1 Min.). Dann neu aufstellen und besonders die «Wechsler» fragen: Welches Argument hat dich überzeugt?" },
+      { k: "exit", min: 4, t: "Mein Urteil", q: "Was würdest du an Linas Stelle tun?", sub: "Schreib zwei Argumente auf und ein Gegenargument, das du ernst nimmst.",
+        regie: "Freiwillig 2–3 vorlesen lassen." },
+    ] },
+
+  { id: "zivil", area: "gem", icon: "🦸", title: "Zivilcourage", dossier: 12,
+    short: "Warum schauen so viele weg, wenn jemand Hilfe braucht? Zuschauer-Effekt, ein berühmtes Experiment und die Situation «Im Tram»: Wie kann ich helfen, ohne mich in Gefahr zu bringen?",
+    goals: ["Erklären, was Zivilcourage ist und warum viele nicht eingreifen", "Regeln kennen, wie man hilft, ohne sich selbst zu gefährden", "In einer Dilemma-Situation eine begründete Entscheidung treffen"],
+    lp: "ERG.2.2 · ERG.5.6",
+    sens: "SuS können eigene Erfahrungen mit Gewalt oder Belästigung haben. Keine Details erfragen. Klar sagen: Niemand muss sich selbst in Gefahr bringen; Hilfe holen ist auch Zivilcourage.",
+    extra: ["Ist es Zivilcourage, als Einzige oder Einziger bei einem rassistischen Witz zu widersprechen?", "Gilt Zivilcourage auch im Klassenchat?", "Was hilft dir, mutig zu sein?"],
+    steps: [
+      { k: "impuls", min: 3, t: "Einstieg", q: "Auf dem Pausenplatz wird jemand ausgelacht. 30 Leute schauen zu. Warum hilft niemand?",
+        sub: "Denk kurz allein nach, dann sammeln wir Gründe.", regie: "3–5 Gründe mündlich sammeln, noch nicht bewerten." },
+      { k: "text", min: 6, t: "Warum schauen so viele weg?", head: "Warum schauen so viele weg?",
+        paras: ["Zivilcourage heisst: im Alltag mutig für andere oder für Werte einstehen, auch wenn es unangenehm ist. Zum Beispiel, wenn jemand im Bus beleidigt, im Klassenchat fertiggemacht oder auf der Strasse bedrängt wird.",
+          "Oft schauen viele zu, aber niemand hilft. Fachleute nennen das den Zuschauer-Effekt: Je mehr Menschen anwesend sind, desto weniger fühlt sich die einzelne Person verantwortlich («Es wird schon jemand anderes helfen»). Dazu kommen Unsicherheit («Ist das wirklich ein Notfall?»), Angst vor Peinlichkeit und Angst, selbst angegriffen zu werden.",
+          "Helfen heisst aber nicht, den Helden zu spielen. Schon kleine Schritte wirken: andere direkt ansprechen («Sie mit der roten Jacke, helfen Sie mir bitte!»), Hilfe holen, die Polizei (117) oder die Sanität (144) rufen, die betroffene Person ansprechen («Komm, setz dich zu mir»), sich Merkmale merken und später als Zeugin oder Zeuge aussagen."],
+        qs: ["Was ist der Zuschauer-Effekt?", "Nenne drei Arten zu helfen, ohne dich selbst in Gefahr zu bringen."],
+        regie: "Vorlesen lassen, die zwei Fragen mündlich klären." },
+      { k: "reveal", min: 5, t: "Das Rauch-Experiment", head: "Das Rauch-Experiment (USA, 1968)", btn: "Wie ging es aus?",
+        teaser: "Studierende füllen allein oder in kleinen Gruppen einen Fragebogen aus. Plötzlich quillt Rauch durch einen Lüftungsschlitz ins Zimmer. Was tun sie?",
+        paras: ["Die Forscher John Darley und Bibb Latané wollten wissen, wann Menschen einen Notfall melden.",
+          "Wer allein im Raum war, meldete den Rauch meistens nach kurzer Zeit: etwa drei von vier Personen.",
+          "Sassen zwei eingeweihte Personen im Raum, die so taten, als sei nichts, meldete den Rauch nur etwa eine von zehn Personen. Die anderen arbeiteten weiter, obwohl sie husteten und sich die Augen rieben.",
+          "Das zeigt: Wir richten uns stark danach, wie die anderen reagieren. Wenn niemand etwas tut, halten wir eine Situation für harmlos."],
+        regie: "Zuerst nur die Ausgangslage zeigen und raten lassen: Wie viele melden den Rauch? Dann auflösen." },
+      { k: "story", min: 3, t: "Situation: Im Tram", head: "Im Tram",
+        paras: ["Du fährst am Abend allein mit dem Tram nach Hause. Drei ältere Jugendliche beleidigen eine Frau mit Kopftuch und lachen laut. Die Frau schaut zu Boden. Im Tram sitzen noch etwa zehn andere Leute, alle schauen auf ihr Handy."],
+        ask: "Was machst du?", regie: "Vorlesen. Direkt weiter zu den Möglichkeiten." },
+      { k: "karten", min: 4, t: "Was machst du?", q: "Welche Möglichkeit wählst du?", task: "Alle zeigen gleichzeitig mit den Fingern die Nummer (1–6).",
+        items: ["Ich mache nichts.", "Ich sage laut: «Hört auf damit!»", "Ich setze mich zu der Frau und spreche sie an.", "Ich spreche andere Fahrgäste direkt an.", "Ich drücke den Notknopf oder informiere den Tramführer.", "Ich rufe die Polizei (117)."],
+        regie: "Kurz auszählen, noch nicht diskutieren.",
+        lsg: "Sinnvoll: andere Fahrgäste ansprechen, Tramführer informieren, sich zur Frau setzen, 117 rufen. «Hört auf!» kann wirken, aber auch eskalieren." },
+      { k: "liste", min: 12, t: "Diskussion in Gruppen", task: "Gruppen à 4–6: Besprecht die Punkte der Reihe nach und notiert Stichworte.",
+        points: [["Welche Möglichkeit wählt ihr, und warum? Was spricht gegen die anderen?", "Eigene Sicherheit zuerst, dann Hilfe organisieren."],
+          ["Ändert sich eure Entscheidung, wenn die Jugendlichen betrunken wären oder ihr zu dritt unterwegs seid?", "Mehr Risiko: Abstand halten, Hilfe holen. Zu dritt: mehr Möglichkeiten."],
+          ["Was würde sich die Frau wohl wünschen?", "Nicht allein gelassen werden, gesehen werden."]],
+        fazit: "Unsere drei Regeln für sicheres Helfen: …", regie: "Herumgehen und zuhören. Falls eine Gruppe «nichts tun» wählt: «Was würdest du dir wünschen, wenn du die Frau wärst?»" },
+      { k: "sammeln", min: 7, t: "Regeln für sicheres Helfen", q: "Unsere Regeln für sicheres Helfen",
+        hint: "Mögliche Regeln: Ich bringe mich nicht in Gefahr. Ich spreche andere direkt an. Ich hole Hilfe (117, 144, Personal). Ich spreche die betroffene Person an. Ich merke mir Merkmale und sage als Zeugin oder Zeuge aus.",
+        regie: "Jede Gruppe nennt ihre beste Regel. Hier eintippen oder an die Wandtafel schreiben." },
+      { k: "exit", min: 3, t: "Exit-Ticket", q: "Was wirst du tun, wenn du das nächste Mal siehst, dass jemand fertiggemacht wird?", sub: "Ein Satz auf dein Blatt.",
+        regie: "Einsammeln ist nicht nötig." },
+    ] },
+
+  { id: "gemeinschaft", area: "gem", icon: "🏝️", title: "Was braucht eine gute Gemeinschaft?", dossier: 20,
+    short: "Gedankenexperiment «Gestrandet»: Die Klasse muss ein Jahr ohne Erwachsene auf einer Insel leben. Die Gruppen erfinden Regeln, Entscheidungen und Strafen. Zum Schluss die wahre Geschichte von ‘Ata.",
+    goals: ["Im Gedankenexperiment Regeln für eine Gemeinschaft entwickeln und begründen", "Erklären, warum Regeln, Mitbestimmung und Fairness wichtig sind", "Ergebnisse in Stichworten präsentieren"],
+    lp: "ERG.5.4 · ERG.2.1",
+    sens: null,
+    extra: ["Sind Menschen eher hilfsbereit oder eher egoistisch?", "Braucht jede Gemeinschaft eine Chefin oder einen Chef?", "Welche Schulregeln sind wirklich nötig?"],
+    steps: [
+      { k: "story", min: 4, t: "Gedankenexperiment: Gestrandet", head: "Gestrandet",
+        paras: ["Auf dem Flug ins Klassenlager muss euer Flugzeug auf einer abgelegenen Insel notlanden. Alle aus eurer Klasse sind unverletzt, aber die Besatzung ist mit dem Rettungsboot Hilfe holen gegangen.",
+          "Es gibt keine Erwachsenen, kein Netz, kein Internet. Die Insel hat Süsswasser, Fische, Früchte und Holz. Ihr wisst: Rettung kommt frühestens in einem Jahr."],
+        ask: "Wie wollt ihr zusammenleben?", regie: "Vorlesen, kurz wirken lassen." },
+      { k: "impuls", min: 4, t: "Allein nachdenken", q: "Welche drei Regeln sind für eure Inselgemeinschaft am wichtigsten?", sub: "Schreib sie allein auf ein Blatt.",
+        regie: "Ruhig arbeiten lassen. Noch nicht austauschen." },
+      { k: "liste", min: 17, t: "Gründet eure Inselgemeinschaft", task: "Gruppen à 4–6: Beantwortet die Fragen der Reihe nach und notiert Stichworte für eure Präsentation. Gebt eurer Gemeinschaft einen Namen.",
+        points: [["Entscheiden: Wer bestimmt? Eine Person, eine kleine Gruppe, alle zusammen?", "Abstimmung aller oder ein gewählter Rat."],
+          ["Regeln: Welche fünf Regeln gelten für alle?", "Teilen, keine Gewalt, alle helfen mit, Feuer bewachen, Streit besprechen."],
+          ["Arbeit: Wer übernimmt welche Aufgaben (Wasser, Essen, Feuer, Hütten)? Wie verteilt ihr unbeliebte Arbeiten?", "Ämtliplan, abwechseln, nach Stärken."],
+          ["Regelbruch: Was passiert, wenn jemand stiehlt, faul ist oder andere angreift?", "Wiedergutmachung, Gespräch, Vorrechte entziehen."],
+          ["Schwächere: Was macht ihr, wenn jemand krank wird oder Angst hat?", "Pflege und Schutz durch alle."],
+          ["Streit: Wie löst ihr Konflikte?", "Gespräch, Vermittlung, Abkühlzeit."]],
+        fazit: "Unsere Gemeinschaft heisst …",
+        regie: "Wählt eine Gruppe «die Stärksten bestimmen»: «Was passiert mit den anderen?» Harte Strafen: «Wollt ihr dort leben, wenn ihr selbst einen Fehler macht?»" },
+      { k: "runde", min: 10, t: "Präsentation", per: 1.5, task: "Jede Gruppe stellt ihre Gemeinschaft vor (höchstens 1½ Minuten). Die anderen achten darauf: Was ist gleich, was anders?",
+        regie: "Pro Gruppe ▸ Timer starten." },
+      { k: "reveal", min: 7, t: "Die wahre Geschichte von ‘Ata", head: "Die wahre Geschichte von ‘Ata", btn: "Die Geschichte erzählen",
+        teaser: "Im berühmten Roman «Herr der Fliegen» (1954) stranden Jungen auf einer Insel und gehen aufeinander los. Aber was passiert, wenn das wirklich geschieht?",
+        paras: ["1965 fuhren sechs Jungen aus Tonga, 13 bis 16 Jahre alt, mit einem Boot aufs Meer. Ein Sturm trieb sie ab, nach acht Tagen strandeten sie auf ‘Ata, einer unbewohnten Felseninsel im Pazifik.",
+          "Sie blieben 15 Monate dort. Sie arbeiteten in Zweierteams, die abwechselnd Wache hielten, Feuer hüteten, kochten und den Garten pflegten. Gab es Streit, gingen die Streitenden auseinander, beruhigten sich und versöhnten sich wieder.",
+          "Abends sangen sie zusammen. Als sich einer das Bein brach, schienten die anderen es mit Stöcken und übernahmen seine Arbeit. 1966 entdeckte sie ein australischer Kapitän und brachte alle sechs gesund nach Hause."],
+        regie: "Danach kurz: Was hat den Jungen geholfen? (Zusammenarbeit, feste Aufgaben, Streitregeln, füreinander sorgen)" },
+      { k: "exit", min: 3, t: "Exit-Ticket", q: "Welche Regel oder Idee aus eurer Inselgemeinschaft würde auch unserer Klasse guttun?", sub: "Ein Satz mit Begründung.",
+        regie: "Beispiele: Klassenrat, Ämtliplan, feste Streitregeln." },
+    ] },
+
+  { id: "glueck", area: "eth", icon: "😊", title: "Was macht glücklich?", dossier: 23,
+    short: "Glücksgefühl oder Lebenszufriedenheit? Die SuS gewichten, was sie glücklich macht, und vergleichen das mit der Glücksforschung und mit zwei alten Philosophen.",
+    goals: ["Zwischen kurzem Glücksgefühl und Lebenszufriedenheit unterscheiden", "Ergebnisse der Glücksforschung in eigenen Worten wiedergeben", "Begründen, was für mich zu einem glücklichen Leben gehört"],
+    lp: "ERG.1.1 · ERG.2.1",
+    sens: "Nicht alle SuS erleben gerade eine glückliche Zeit (Trauer, Krankheit, Familienprobleme). Niemand muss Persönliches teilen. Nicht vermitteln, man müsse immer glücklich sein.",
+    extra: ["Ist ein glückliches Leben dasselbe wie ein gutes Leben?", "Sollte Glück ein Schulfach sein?", "Lieber reich oder gesund?"],
+    steps: [
+      { k: "karten", min: 8, t: "Was macht dich glücklich?", letters: true, q: "Was macht dich glücklich?",
+        task: "Schreib die Buchstaben A bis H in deiner Reihenfolge auf (zuerst das Wichtigste). Danach zu zweit vergleichen.",
+        items: ["Freundinnen und Freunde", "Familie", "viel Geld", "Gesundheit", "ein spannendes Hobby", "gutes Aussehen", "viele Follower", "etwas für andere tun"],
+        regie: "Dann Handzeichen: Wer hat «viel Geld» auf den Plätzen 1 bis 3?",
+        lsg: "Für den Vergleich: Beziehungen und Gesundheit landen meist oben, Follower und Aussehen unten." },
+      { k: "text", min: 6, t: "Was die Forschung weiss", head: "Was die Forschung weiss",
+        paras: ["Die Glücksforschung unterscheidet zwei Arten von Glück: Glücksgefühle sind kurze Momente der Freude, etwa beim Lieblingssong oder nach einem Sieg. Lebenszufriedenheit ist ein länger anhaltendes Gefühl, dass das eigene Leben gut und sinnvoll ist.",
+          "Eine Studie der Harvard-Universität begleitet seit 1938 Menschen ein Leben lang. Ihr wichtigstes Ergebnis: Gute Beziehungen machen Menschen glücklicher und gesünder als Geld, Ruhm oder Erfolg. Geld hilft, solange es fehlt; wer genug zum Leben hat, wird durch mehr Geld aber kaum zufriedener.",
+          "Weitere Glücksfaktoren sind Gesundheit, eine sinnvolle Tätigkeit, anderen helfen, Dankbarkeit und das Gefühl, selbst über sein Leben bestimmen zu können.",
+          "Schon vor über 2000 Jahren stritten Philosophen darüber: Epikur meinte, Glück sei ein ruhiges Leben ohne Schmerz mit einfachen Freuden. Aristoteles meinte, glücklich werde, wer seine Fähigkeiten entfaltet und ein gutes Leben in Gemeinschaft führt."],
+        qs: ["Was ist das wichtigste Ergebnis der Harvard-Studie?", "Macht Geld glücklich?"],
+        regie: "Vorlesen lassen, die Fragen mündlich klären." },
+      { k: "zuordnen", min: 4, t: "Gefühl oder Zufriedenheit?", task: "Glücksgefühl oder Lebenszufriedenheit? 1 oder 2 Finger.",
+        keys: [["1", "Glücksgefühl"], ["2", "Lebenszufriedenheit"]],
+        items: [["Nach einem Sieg jubeln", "1"], ["Das Gefühl, dass das eigene Leben sinnvoll ist", "2"], ["Der Lieblingssong läuft im Radio", "1"],
+          ["Eine Freundschaft, die seit Jahren hält", "2"], ["Ein neues Handy auspacken", "1"]],
+        regie: "Fall vorlesen, alle zeigen, dann auflösen." },
+      { k: "liste", min: 14, t: "Impulsfragen in Gruppen", choose: 3, task: "Gruppen à 4–6: Wählt drei Fragen und diskutiert sie nacheinander.",
+        points: [["Kann man Glück lernen oder üben?", "Teilweise: Dankbarkeit, Beziehungen, Bewegung, anderen helfen."],
+          ["Machen Social Media glücklicher oder unglücklicher?", "Verbindung mit anderen, aber auch ständiges Vergleichen."],
+          ["Ist man glücklicher, wenn man alles bekommt, was man will?", "Man gewöhnt sich schnell. Glück braucht auch Sinn."],
+          ["Kann man glücklich sein, wenn es anderen schlecht geht?", "Mitgefühl, Gerechtigkeit."],
+          ["Braucht es auch traurige Momente, damit man Glück erkennt?", "Der Kontrast macht Glück bewusst."],
+          ["Wer hat recht: Epikur oder Aristoteles?", "Ruhe und Genuss oder Entfaltung und Gemeinschaft."]],
+        regie: "Stolperstein «Mit Geld kann man alles kaufen»: «Auch Freundschaft oder Gesundheit?»" },
+      { k: "sammeln", min: 9, t: "Was nehmen wir mit?", q: "Was macht Menschen glücklich? Was hat uns überrascht?",
+        hint: "Beziehungen, Gesundheit, Sinn, anderen helfen, Dankbarkeit. Überraschend oft: Geld macht nur bis zu einem gewissen Punkt zufriedener.",
+        regie: "Jede Gruppe nennt ihre spannendste Frage und eine Erkenntnis." },
+      { k: "exit", min: 4, t: "Exit-Ticket", q: "Beschreibe einen Moment, in dem du zufrieden warst, nicht wegen etwas Gekauftem.", sub: "Was hat diesen Moment ausgemacht? Niemand muss vorlesen.",
+        regie: "Freiwillig vorlesen lassen, nicht nachfragen." },
+    ] },
+
+  { id: "gerecht", area: "eth", icon: "⚖️", title: "Was ist gerecht?", dossier: 26,
+    short: "Gleichheit, Leistung oder Bedürfnis? Die SuS lernen drei Prinzipien kennen, stellen sich in die Ecken und verteilen im Dilemma «Die Klassenkasse» 600 Franken möglichst gerecht.",
+    goals: ["Die Prinzipien Gleichheit, Leistung und Bedürfnis unterscheiden", "In einem Fall begründen, welches Prinzip gerecht ist", "Erklären, warum gerecht nicht immer «alle gleich» bedeutet"],
+    lp: "ERG.2.1 · ERG.2.2",
+    sens: "Jonas’ Situation (wenig Geld) sachlich behandeln, keine Rückschlüsse auf reale Familien in der Klasse.",
+    extra: ["Ist das Leben gerecht?", "Sind Noten gerecht?", "Wer entscheidet, was jemand «braucht»?"],
+    steps: [
+      { k: "impuls", min: 3, t: "Einstieg", q: "Ist es gerecht, wenn alle gleich viel bekommen?", sub: "Denk an ein Beispiel, wo das gerecht ist, und eines, wo es ungerecht ist.",
+        regie: "2–3 Beispiele sammeln. Stolperstein: Brille für alle oder nur für die, die sie brauchen?" },
+      { k: "text", min: 4, t: "Drei Arten, gerecht zu verteilen", head: "Drei Arten, gerecht zu verteilen",
+        items: [["Gleichheit", "Alle bekommen gleich viel. «Jeder gehört dazu, also bekommt jeder denselben Teil.»"],
+          ["Leistung", "Wer mehr beiträgt, bekommt mehr. «Wer mehr arbeitet, soll auch mehr davon haben.»"],
+          ["Bedürfnis", "Wer mehr braucht, bekommt mehr. «Wer es schwerer hat, braucht mehr Unterstützung.»"]],
+        after: "Oft werden die Prinzipien kombiniert. Die Frage ist dann: Welches gilt in welcher Situation?", regie: "Vorlesen." },
+      { k: "zuordnen", min: 6, t: "Welches Prinzip steckt dahinter?", task: "Gleichheit, Leistung oder Bedürfnis? 1, 2 oder 3 Finger.",
+        keys: [["1", "Gleichheit"], ["2", "Leistung"], ["3", "Bedürfnis"]],
+        items: [["Alle Menschen in der Schweiz haben bei Abstimmungen eine Stimme.", "1"], ["Wer an der Prüfung mehr Punkte hat, bekommt eine bessere Note.", "2"],
+          ["Eine Schülerin mit Legasthenie erhält an der Prüfung mehr Zeit.", "3"], ["Wer mehr verdient, zahlt auch mehr Steuern.", "3", "Gemeint ist die Leistungsfähigkeit: Wer mehr hat, kann mehr beitragen. Darüber lässt sich streiten."],
+          ["Jedes Kind bekommt an der Geburtstagsparty gleich viel Kuchen.", "1"], ["Die beste Spielerin darf als erste ein Team wählen.", "2"]],
+        regie: "Fall vorlesen, alle zeigen, dann auflösen." },
+      { k: "story", min: 4, t: "Die Klassenkasse", head: "Die Klassenkasse",
+        paras: ["Die Klasse 2a hat am Herbstmarkt Kuchen verkauft und 600 Franken eingenommen. Das Geld soll für das Klassenlager verwendet werden.",
+          "Lena und Marco haben je fünf Kuchen gebacken und zwei Nachmittage am Stand gestanden. Andere haben nichts gebacken, aber einen Nachmittag verkauft. Drei Schüler waren gar nicht da.",
+          "Das Lager kostet pro Person 250 Franken. Für die Familie von Jonas ist das sehr viel Geld; er hat gesagt, er komme vielleicht nicht mit. Ayla hat eine Behinderung und braucht im Lager eine Begleitperson, die zusätzlich kostet."],
+        ask: "Wie soll das Geld verteilt werden?", regie: "Vorlesen." },
+      { k: "linie", min: 5, t: "Drei Ecken", q: "Nach welchem Prinzip soll die Klasse das Geld verteilen?",
+        corners: [["Fensterseite", "Gleichheit"], ["Türseite", "Leistung"], ["Wandtafel", "Bedürfnis"]],
+        regie: "SuS stellen sich in die Ecke ihres Prinzips. 3–4 begründen." },
+      { k: "liste", min: 14, t: "Diskussion in Gruppen", task: "Gruppen à 4–6: Besprecht die Punkte und macht am Schluss einen konkreten Vorschlag (total 600 Franken).",
+        points: [["Wer hat im Fall «Klassenkasse» welche Ansprüche? Zählt alle auf.", "Alle; Lena und Marco (Leistung); Jonas und Ayla (Bedürfnis); die Abwesenden."],
+          ["Was würde passieren, wenn ihr nur nach Leistung verteilt? Und nur nach Bedürfnis?", "Jonas bleibt zu Hause / die Fleissigen fühlen sich ausgenutzt."],
+          ["Wie viel sollen die drei Schüler bekommen, die nicht da waren?", "Oft ein kleinerer Teil; Gründe fürs Fehlen sind unbekannt."],
+          ["Macht einen konkreten Vorschlag: Wer bekommt wie viel?", "Z. B. Grundbetrag für alle, Zusatz für Jonas und die Begleitung von Ayla, ein Dank an Lena und Marco."]],
+        fazit: "Unsere Verteilung ist gerecht, weil …", regie: "Herumgehen, Rechnungen prüfen lassen." },
+      { k: "runde", min: 6, t: "Verteilungen vorstellen", per: 1, task: "Jede Gruppe stellt ihre Verteilung vor (1 Minute). Die Klasse prüft: Welches Prinzip steckt dahinter?",
+        regie: "Pro Gruppe ▸ Timer starten." },
+      { k: "exit", min: 3, t: "Exit-Ticket", q: "Ist es gerecht, dass manche Menschen viel mehr verdienen als andere?", sub: "Begründe mit einem der drei Prinzipien.",
+        regie: "Gute Antworten sehen beide Seiten: Leistung (Verantwortung, Ausbildung) und Chancengleichheit." },
+    ] },
+
+  { id: "luegen", area: "eth", icon: "🤥", title: "Darf man lügen?", dossier: 28,
+    short: "Lügen-Ampel, Kant gegen die Folgenabwägung und das Dilemma «Die Frage an der Tür»: Darf Elias lügen, um seinen Freund zu schützen?",
+    goals: ["Lügen nach ihrer Schwere einschätzen", "Die Pflichtethik (Kant) und die Folgenabwägung unterscheiden", "In einem Dilemma eine begründete Entscheidung treffen"],
+    lp: "ERG.2.2 · ERG.2.1",
+    sens: null,
+    extra: ["Ist Schweigen auch lügen?", "Lügen Erwachsene mehr als Jugendliche?", "Gibt es eine Welt ganz ohne Lügen, und möchtest du dort leben?"],
+    steps: [
+      { k: "ampel", min: 8, t: "Lügen-Ampel", task: "Wie schlimm findest du diese Lüge? Daumen hoch = grün (in Ordnung), Daumen quer = gelb (heikel), Daumen runter = rot (nicht in Ordnung).",
+        items: [["Du sagst deiner Grossmutter, dass dir ihr selbst gestrickter Pulli gefällt (stimmt nicht).", "g", "Häufigste Antwort, oft auch gelb."],
+          ["Du sagst der Lehrerin, du hättest die Hausaufgaben vergessen (du hattest keine Lust).", "r", "Oft auch gelb."],
+          ["Du verrätst einer Freundin nicht, dass ihr eine Überraschungsparty geplant habt.", "g", "Das ist Schweigen, keine Lüge."],
+          ["Du gibst dich online als älter aus, um eine App nutzen zu dürfen.", "y", "Oft auch rot."],
+          ["Du sagst, ein Kollege sei schuld, obwohl du es warst.", "r", null]],
+        regie: "Situation vorlesen, alle zeigen gleichzeitig. Bei Uneinigkeit 1–2 Begründungen. Die Ampel ist eine Einschätzung, keine Lösung." },
+      { k: "text", min: 5, t: "Zwei Sichtweisen", head: "Zwei Sichtweisen",
+        items: [["Pflichtethik (Immanuel Kant, 1724–1804)", "Lügen ist immer falsch. Wenn alle lügen dürften, könnte man niemandem mehr vertrauen. Entscheidend ist nicht, was danach passiert, sondern ob die Handlung selbst richtig ist."],
+          ["Folgenabwägung (z. B. John Stuart Mill, 1806–1873)", "Eine Handlung ist richtig, wenn sie für alle Betroffenen die besten Folgen hat. Eine Lüge kann erlaubt sein, wenn sie grösseren Schaden verhindert."]],
+        regie: "Vorlesen lassen." },
+      { k: "impuls", min: 3, t: "Kurz überlegt", q: "Was würde Kant zur Notlüge bei der Grossmutter sagen? Und die Folgenabwägung?", sub: "Zu zweit 1 Minute, dann sammeln.",
+        lsg: "Kant: Auch die Notlüge ist falsch, besser ehrlich und freundlich sein. Folgenabwägung: erlaubt, sie schadet niemandem und freut die Grossmutter.",
+        regie: "Dann auflösen." },
+      { k: "story", min: 5, t: "Die Frage an der Tür", head: "Die Frage an der Tür",
+        paras: ["Elias ist allein zu Hause. Plötzlich klingelt es Sturm. Vor der Tür steht sein Nachbar Kevin (17). Er ist ausser sich vor Wut und hat Alkohol getrunken.",
+          "Kevin schreit: «Wo ist Luca? Ich weiss, dass er bei euch ist! Ich mach ihn fertig!» Luca, Elias’ bester Freund, hat sich tatsächlich vor zehn Minuten in Elias’ Zimmer versteckt. Er hat Kevin vorher im Chat beleidigt.",
+          "Elias hat seinen Eltern versprochen, nie zu lügen. Ausserdem findet er, dass Luca an der Sache nicht unschuldig ist."],
+        ask: "Soll Elias die Wahrheit sagen?", regie: "Vorlesen." },
+      { k: "linie", min: 4, t: "Positionslinie", q: "Soll Elias die Wahrheit sagen?", a: "Elias soll die Wahrheit sagen.", b: "Elias darf lügen.",
+        regie: "Fensterseite = A, Türseite = B. 3–4 Begründungen. Merken, wer wo steht." },
+      { k: "liste", min: 12, t: "Diskussion in Gruppen", task: "Gruppen à 4–6: Besprecht die Punkte der Reihe nach und notiert Stichworte.",
+        points: [["Was spricht dafür, dass Elias die Wahrheit sagt? Was dagegen?", "Versprechen und Vertrauen gegen Gewalt verhindern und den Freund schützen."],
+          ["Wie würde Kant entscheiden? Wie die Folgenabwägung?", "Kant: nicht lügen. Folgenabwägung: Lüge zum Schutz erlaubt."],
+          ["Ändert sich etwas, weil Luca Kevin zuerst beleidigt hat?", "Das rechtfertigt keine Gewalt; die Beleidigung muss später geklärt werden."],
+          ["Gibt es eine dritte Möglichkeit, ohne zu lügen und ohne Luca zu verraten?", "Tür nicht öffnen, keine Auskunft geben, Eltern oder 117 anrufen."]],
+        fazit: "Unsere Entscheidung für Elias: …, weil …", regie: "Herumgehen. Gruppen, die schnell fertig sind: Punkt 4 vertiefen." },
+      { k: "linie", min: 4, t: "Positionslinie 2", second: true, q: "Soll Elias die Wahrheit sagen? Hast du deine Meinung geändert?", a: "Elias soll die Wahrheit sagen.", b: "Elias darf lügen.",
+        regie: "Neu aufstellen. Besonders die «Wechsler» fragen: Was hat dich überzeugt?" },
+      { k: "exit", min: 4, t: "Meine Regel", q: "Wann ist für dich eine Lüge erlaubt, und wann nie?", sub: "Formuliere eine eigene Regel.",
+        regie: "2–3 Regeln vorlesen lassen. Hinweis: Kant hat genau so ein Beispiel diskutiert und blieb dabei: nicht lügen." },
+    ] },
+
+  { id: "posten", area: "eth", icon: "📸", title: "Darf ich das posten?", dossier: 32,
+    short: "Recht am eigenen Bild: Die SuS beurteilen mit der Posting-Ampel, was man teilen darf, diskutieren den Fall «Das Partyvideo» und formulieren Klassen-Postregeln.",
+    goals: ["Erklären, was das Recht am eigenen Bild bedeutet", "In Fällen beurteilen, ob ein Foto oder Video geteilt werden darf", "Regeln für einen respektvollen Umgang mit Bildern formulieren"],
+    lp: "ERG.2.2 · Medien und Informatik",
+    sens: "Wenn es um intime Bilder geht: klar machen, dass Herstellen, Besitzen und Weiterleiten sexueller Bilder von Minderjährigen strafbar ist, auch unter Jugendlichen, und dass Betroffene nicht schuld sind. Keine Details im Plenum.",
+    extra: ["Was ist «Sharenting», und sollten Eltern Fotos ihrer Kinder posten dürfen?", "Was tun, wenn ein peinliches Foto von dir herumgeht?", "Gilt das Recht am eigenen Bild auch für Lehrpersonen?"],
+    steps: [
+      { k: "impuls", min: 3, t: "Einstieg", q: "Wie viele Fotos von dir sind im Netz, und wer hat sie gepostet?", sub: "Denk allein nach. Niemand muss antworten.",
+        regie: "Nur kurz nachdenken lassen, dann direkt zum Text." },
+      { k: "text", min: 5, t: "Mein Bild gehört mir", head: "Mein Bild gehört mir",
+        paras: ["Ein Foto ist schnell gemacht und noch schneller geteilt. Doch in der Schweiz gilt: Jede Person entscheidet selbst, ob ein Bild von ihr veröffentlicht wird. Das nennt man Recht am eigenen Bild. Es ist Teil des Persönlichkeitsschutzes im Zivilgesetzbuch.",
+          "Besonders streng ist das Gesetz beim heimlichen Filmen oder Fotografieren im privaten Bereich, zum Beispiel in einer Garderobe oder zu Hause: Das ist strafbar. Auch Screenshots von privaten Chats weiterzuleiten, kann Vertrauen zerstören und rechtliche Folgen haben. Ausnahmen gibt es etwa bei grossen öffentlichen Anlässen, wo einzelne Personen nicht im Mittelpunkt stehen.",
+          "Wichtig: Was einmal im Netz ist, lässt sich kaum mehr löschen. Die einfachste Regel lautet deshalb: Vor dem Posten fragen. Und: Wenn jemand Nein sagt, gilt das."],
+        regie: "Vorlesen lassen." },
+      { k: "ampel", min: 8, t: "Posting-Ampel", task: "Darf man das posten? Daumen hoch = grün (ja), Daumen quer = gelb (nur mit Einwilligung), Daumen runter = rot (nein).",
+        items: [["Ein Selfie von dir allein vor dem Matterhorn.", "g", null], ["Ein Gruppenfoto vom Klassenlager, auf dem alle gut erkennbar sind.", "y", "Schulen haben oft eigene Regeln."],
+          ["Ein heimlich gefilmtes Video einer Lehrerin, die sich im Unterricht aufregt.", "r", null], ["Ein Screenshot aus einem privaten Chat, in dem eine Freundin über jemanden lästert.", "r", null],
+          ["Ein Foto aus der Garderobe nach dem Turnen.", "r", "Strafbar."], ["Ein Foto vom Fussballmatch im Stadion, auf dem viele Zuschauende zu sehen sind.", "g", "Öffentlicher Anlass, niemand steht im Mittelpunkt."]],
+        regie: "Alle zeigen gleichzeitig, dann auflösen. Bei Uneinigkeit begründen lassen." },
+      { k: "story", min: 3, t: "Fall: Das Partyvideo", head: "Das Partyvideo",
+        paras: ["Nina (15) hat an einer Party zu viel getrunken und tanzt peinlich auf einem Tisch. Tim filmt sie und schickt das Video «nur an zwei Kollegen».",
+          "Am Montag hat es die halbe Schule gesehen. Nina will nicht mehr zur Schule. Tim sagt: «Ich habe es ja nicht gepostet, nur geschickt.»"],
+        ask: "Ist Tims Ausrede gültig?", regie: "Vorlesen." },
+      { k: "liste", min: 13, t: "Diskussion in Gruppen", task: "Gruppen à 4–6: Besprecht die Punkte der Reihe nach und notiert Stichworte.",
+        points: [["Welche Rechte von Nina wurden verletzt?", "Recht am eigenen Bild, Persönlichkeitsschutz, Ehre."],
+          ["Ist Tims Ausrede gültig? Was ist der Unterschied zwischen «posten» und «schicken»?", "Nein: Schicken ist auch Verbreiten. Danach hat niemand mehr die Kontrolle."],
+          ["Welche Verantwortung haben die, die das Video weitergeleitet haben?", "Sie verstärken den Schaden und tragen Mitverantwortung."],
+          ["Was kann Nina jetzt tun? Was können die anderen tun, um zu helfen?", "Löschen verlangen, melden, Hilfe holen (Eltern, Schulsozialarbeit, 147); andere: nicht weiterleiten, löschen, zu Nina halten."]],
+        fazit: "Unsere wichtigste Regel für Fotos und Videos: …", regie: "Herumgehen und zuhören." },
+      { k: "sammeln", min: 8, t: "Unsere Klassen-Postregeln", q: "Unsere Klassen-Postregeln",
+        hint: "Vor dem Posten fragen. Nein heisst nein. Nichts Heimliches filmen. Keine Screenshots privater Chats weiterleiten. Peinliches löschen statt weiterleiten.",
+        regie: "Jede Gruppe nennt ihre wichtigste Regel. Hier eintippen oder an die Wandtafel." },
+      { k: "exit", min: 3, t: "Exit-Ticket", q: "Würdest du wollen, dass deine Eltern Babyfotos von dir auf Social Media posten?", sub: "Ein Satz mit Begründung.",
+        regie: "Freiwillig vorlesen lassen." },
+    ] },
+
+  { id: "ki", area: "eth", icon: "🤖", title: "Künstliche Intelligenz: Hilfe oder Gefahr?", dossier: 33,
+    short: "Wo steckt KI schon drin? Die SuS sammeln Chancen und Risiken, diskutieren, wann KI in der Schule fair ist, und einigen sich auf eine KI-Regel für die Klasse.",
+    goals: ["Chancen und Risiken von KI an Beispielen erklären", "Begründen, wann der Einsatz von KI in der Schule fair ist", "Eine Regel für den Umgang mit KI formulieren"],
+    lp: "ERG.2.2 · Medien und Informatik",
+    sens: "Die Schulregeln zu KI-Werkzeugen vorher kurz nachlesen, damit die Klassenregel nicht im Widerspruch dazu steht.",
+    extra: ["Kann eine KI kreativ sein?", "Vernichtet KI Arbeitsplätze, oder schafft sie neue?", "Wer sollte über KI entscheiden: Firmen, Staat, alle?"],
+    steps: [
+      { k: "karten", min: 4, t: "KI-Check", q: "Wo steckt künstliche Intelligenz drin?", task: "Hand hoch bei jedem Punkt, den du schon benutzt hast.",
+        items: ["Sprachassistent (z. B. Siri)", "Übersetzungs-App", "Chatbot für Texte", "Filter in Foto-Apps", "Empfehlungen auf TikTok oder YouTube", "Bildgenerator", "Gesichtserkennung beim Handy", "Navigation mit Stauprognose"],
+        regie: "Punkt für Punkt vorlesen, Hände zählen.", lsg: "In allen acht steckt KI bzw. maschinelles Lernen." },
+      { k: "text", min: 6, t: "KI ist überall", head: "KI ist überall, die Regeln fehlen noch",
+        paras: ["Ob Übersetzungen, Hausaufgabenhilfe oder Bildbearbeitung: Künstliche Intelligenz (KI) ist im Alltag angekommen. Programme, die Texte schreiben oder Bilder erzeugen, werden von Millionen Menschen genutzt, auch von vielen Schülerinnen und Schülern.",
+          "Die Chancen sind gross: KI kann Krankheiten früher erkennen, Menschen mit Behinderungen unterstützen, Übersetzungen erleichtern und mühsame Arbeit abnehmen. Doch es gibt auch Risiken: KI macht Fehler und erfindet manchmal Fakten. Sie kann Vorurteile aus ihren Trainingsdaten übernehmen und Menschen benachteiligen. Mit KI lassen sich täuschend echte Fälschungen herstellen. Und oft ist unklar, was mit den eingegebenen Daten passiert.",
+          "Viele Länder, auch die Schweiz, arbeiten an Regeln für KI. Und auch die Schulen ringen darum: Ist es Schummeln, wenn ein Aufsatz mit KI geschrieben wird? Oder ist KI ein Werkzeug wie ein Taschenrechner, das man richtig nutzen lernen muss?"],
+        regie: "Vorlesen lassen." },
+      { k: "sammeln", min: 6, t: "Chancen und Risiken", q: "Chancen und Risiken von KI", cols: ["Chancen", "Risiken"],
+        hint: "Chancen: Medizin (Früherkennung), Hilfe bei Behinderungen, Übersetzungen, mühsame Arbeit abnehmen. Risiken: Fehler und erfundene Fakten, Vorurteile, Fälschungen, Datenschutz.",
+        regie: "Aus dem Text sammeln, je drei. Eintippen oder an die Wandtafel." },
+      { k: "liste", min: 14, t: "KI in der Schule", task: "Gruppen à 4–6: Besprecht die Punkte der Reihe nach. Am Schluss: eure KI-Regel für die Klasse.",
+        points: [["Wann ist es fair, KI für Hausaufgaben zu nutzen, wann ist es Schummeln?", "Fair: erlaubt, offen deklariert, zum Lernen. Schummeln: fremde Leistung als eigene ausgeben."],
+          ["Wer ist verantwortlich, wenn eine KI einen Fehler macht: die Firma, die Nutzerin, niemand?", "Hersteller, Nutzende (müssen prüfen), Staat (Regeln)."],
+          ["Sollte man immer erfahren, wenn ein Text oder Bild von einer KI stammt?", "Transparenz ist ein Ziel vieler geplanter Regeln."],
+          ["Gibt es Aufgaben, die eine KI nie übernehmen sollte (z. B. Noten geben, Urteile fällen)?", "Entscheide über Menschen: Noten, Urteile, Anstellungen."]],
+        fazit: "Unsere KI-Regel für die Klasse: …", regie: "Herumgehen und zuhören." },
+      { k: "linie", min: 6, t: "Positionslinie", q: "Soll KI für Hausaufgaben erlaubt sein?", a: "Ja, immer.", b: "Nein, nie.",
+        regie: "Zuerst stellen die Gruppen ihre KI-Regel vor (je 30 Sekunden), dann aufstellen und 3–4 begründen lassen." },
+      { k: "exit", min: 4, t: "Exit-Ticket", q: "Wie wird KI dein Leben in zehn Jahren verändern?", sub: "Was freut dich, was macht dir Sorgen?",
+        regie: "Gute Antworten nennen konkrete Bereiche und begründen." },
+    ] },
+
+  { id: "kinderrechte", area: "eth", icon: "🧒", title: "Kinderrechte", dossier: 37,
+    short: "Die UNO-Kinderrechtskonvention und ihre vier Grundprinzipien: Die SuS ordnen Alltagsfälle zu, diskutieren Mitsprache, Privatsphäre und Stimmrecht ab 16 und sammeln, wo sie mitreden möchten.",
+    goals: ["Die vier Grundprinzipien der Kinderrechtskonvention nennen", "Alltagssituationen den Kinderrechten zuordnen", "Begründen, wo Jugendliche mehr Mitsprache haben sollten"],
+    lp: "ERG.2.1 · ERG.5.4",
+    sens: "Das Thema kann Erfahrungen mit Gewalt, Vernachlässigung oder Ausbeutung berühren. Wer betroffen wirkt, nicht im Plenum befragen; nach der Lektion Einzelgespräch, Schulsozialarbeit, ggf. Meldung gemäss Schulvorgaben.",
+    extra: ["Erwachsen mit 16, 18 oder 21?", "Gibt es ein Recht auf Fehler?", "Welches Kinderrecht fehlt noch?"],
+    steps: [
+      { k: "impuls", min: 3, t: "Einstieg", q: "Welche Rechte sollten alle Kinder auf der Welt haben?", sub: "Schreib drei auf, dann sammeln wir.",
+        regie: "4–6 Rechte mündlich sammeln." },
+      { k: "text", min: 6, t: "Rechte nur für Kinder", head: "Rechte nur für Kinder",
+        paras: ["Kinder haben dieselben Menschenrechte wie Erwachsene. Weil sie aber besonders verletzlich sind, gibt es zusätzlich die UNO-Kinderrechtskonvention. Sie wurde am 20. November 1989 verabschiedet und gilt für alle Menschen unter 18 Jahren. Die Schweiz hat sie 1997 ratifiziert. Fast alle Staaten der Welt haben die Konvention unterzeichnet.",
+          "Zu den Kinderrechten gehören etwa das Recht auf Bildung, auf Spiel und Freizeit, auf Schutz vor Gewalt und Ausbeutung, auf Privatsphäre und auf Information. Jedes Jahr am 20. November ist Tag der Kinderrechte."],
+        items: [["1 · Nichtdiskriminierung", "Alle Kinder haben die gleichen Rechte."], ["2 · Kindeswohl", "Bei allen Entscheidungen, die Kinder betreffen, muss ihr Wohl vorrangig berücksichtigt werden."],
+          ["3 · Leben und Entwicklung", "Kinder sollen gesund aufwachsen und sich entfalten können."], ["4 · Mitsprache", "Kinder dürfen ihre Meinung sagen, und diese muss ihrem Alter entsprechend berücksichtigt werden."]],
+        regie: "Vorlesen lassen. Die vier Grundprinzipien bleiben für die nächste Aufgabe wichtig." },
+      { k: "zuordnen", min: 5, t: "Welches Grundprinzip passt?", task: "Welches Grundprinzip passt? 1 bis 4 Finger.",
+        keys: [["1", "Nichtdiskriminierung"], ["2", "Kindeswohl"], ["3", "Leben und Entwicklung"], ["4", "Mitsprache"]],
+        items: [["Bei einer Scheidung fragt das Gericht die 12-jährige Tochter, bei wem sie leben möchte.", "4"], ["Ein Kind mit Behinderung besucht dieselbe Schule wie seine Geschwister.", "1"],
+          ["Eine Behörde entscheidet, dass ein Kind vorübergehend bei Pflegeeltern lebt, weil es zu Hause nicht sicher ist.", "2"], ["Alle Kinder bekommen kostenlose Impfungen und Vorsorgeuntersuchungen.", "3"]],
+        regie: "Fall vorlesen, alle zeigen, dann auflösen." },
+      { k: "liste", min: 16, t: "Impulsfragen in Gruppen", choose: 3, task: "Gruppen à 4–6: Wählt drei Fragen und diskutiert sie nacheinander.",
+        points: [["Haben Kinder in der Schweiz genug Mitsprache, z. B. in der Schule oder Gemeinde?", "Klassenrat, Jugendparlament; oft eher symbolisch."],
+          ["Recht auf Privatsphäre: Dürfen Eltern das Handy ihrer Kinder kontrollieren?", "Schutz gegen Privatsphäre, je nach Alter."],
+          ["Recht auf Spiel und Freizeit: Haben Jugendliche heute zu viel Stress?", "Schule, Hobbys, Handy, Berufswahl."],
+          ["Sollen Jugendliche ab 16 abstimmen dürfen?", "Im Kanton Glarus seit 2007 kantonal möglich; Pro und Contra."],
+          ["Kinderarbeit: Ist es in Ordnung, Kleider zu kaufen, die von Kindern genäht wurden?", "Verantwortung beim Einkaufen, Labels."],
+          ["Brauchen Kinder besondere Rechte, wenn sie doch schon Menschenrechte haben?", "Kinder sind abhängig und verletzlich."]],
+        regie: "Herumgehen und zuhören." },
+      { k: "sammeln", min: 9, t: "Wo wollen wir mitreden?", q: "Wo wollen wir mehr mitreden?",
+        hint: "Z. B. Pausenplatz, Handyregeln, Schulreisen, Jugendraum, Gemeinde. Hinweis auf Schülerrat, Jugendparlament oder die Jugendsession.",
+        regie: "Jede Gruppe stellt ihre spannendste Frage vor und nennt einen Bereich." },
+      { k: "exit", min: 4, t: "Exit-Ticket", q: "Wo möchtest du mehr mitbestimmen: in der Schule, der Familie oder der Gemeinde?", sub: "Mach einen konkreten Vorschlag.",
+        regie: "Freiwillig vorlesen lassen." },
+    ] },
+
+  { id: "religionen", area: "rel", icon: "📖", title: "Fünf Religionen im Überblick", dossier: 38,
+    short: "Judentum, Christentum, Islam, Hinduismus und Buddhismus: Jede Gruppe erarbeitet eine Religion aus einem kurzen Text und stellt sie den anderen vor. Zum Schluss ein kleiner Wissens-Check.",
+    goals: ["Eine der fünf grossen Religionen verständlich erklären", "Die fünf Religionen nach Merkmalen vergleichen", "Gemeinsamkeiten und Unterschiede respektvoll beschreiben"],
+    lp: "ERG.4.1 · ERG.4.3 · ERG.3.1",
+    sens: "Aussenperspektive wahren: «Musliminnen und Muslime glauben …» statt «Gott hat …». SuS mit religiösem Hintergrund nicht als Expertinnen oder Experten ihrer Religion vorführen; freiwillige Ergänzungen sind willkommen.",
+    extra: ["Welche Religion möchtest du genauer kennenlernen, und warum?", "Was haben Judentum, Christentum und Islam gemeinsam?", "Ist der Buddhismus eine Religion, eine Philosophie oder beides?"],
+    steps: [
+      { k: "sammeln", min: 4, t: "Was wissen wir schon?", q: "Welche Religionen kennt ihr? Was wisst ihr schon darüber?",
+        hint: "Nur sammeln, nicht korrigieren. Missverständnisse später mit den Texten klären.", regie: "5–8 Stichworte sammeln." },
+      { k: "texte", min: 18, t: "Gruppen erarbeiten eine Religion",
+        task: "Fünf Gruppen (A bis E). Jede Gruppe liest ihren Text und notiert Stichworte zu den Fragen. Dann übt ihr, eure Religion in 2 Minuten zu erklären.",
+        qs: ["Wann und wo ist die Religion entstanden? Gibt es eine Gründerfigur?", "Woran glauben die Menschen?", "Heilige Schrift(en) und Gotteshaus", "Wichtige Feste und Rituale", "Was ist besonders? Welche Richtungen gibt es?"],
+        texts: [["A", "Judentum", ["Das Judentum ist die älteste der drei Religionen, die sich auf Abraham berufen; seine Anfänge liegen über 3000 Jahre zurück im Gebiet des heutigen Israel und Palästina. Jüdinnen und Juden glauben an einen einzigen Gott, der mit dem Volk Israel einen Bund geschlossen hat. Eine zentrale Figur ist Mose, der das Volk aus Ägypten geführt und die Zehn Gebote erhalten haben soll.",
+            "Die heilige Schrift ist die hebräische Bibel (Tanach), deren erster Teil, die Tora, besonders wichtig ist. Gottesdienste finden in der Synagoge statt, wichtige Lehrer heissen Rabbiner oder Rabbinerinnen. Der wöchentliche Ruhetag ist der Schabbat (Freitagabend bis Samstagabend). Wichtige Feste sind Pessach, Jom Kippur und Chanukka. Mit 13 Jahren feiern Jungen die Bar Mizwa, Mädchen mit 12 oder 13 die Bat Mizwa.",
+            "Weltweit gibt es rund 15 Millionen Jüdinnen und Juden, in der Schweiz etwa 18 000. Es gibt orthodoxe, konservative und liberale Richtungen sowie viele, die sich als jüdisch verstehen, ohne religiös zu leben."]],
+          ["B", "Christentum", ["Das Christentum entstand vor rund 2000 Jahren aus dem Judentum. Im Mittelpunkt steht Jesus von Nazaret, ein jüdischer Wanderprediger. Christinnen und Christen glauben, dass er der Sohn Gottes ist, am Kreuz starb und auferstanden ist. Sie glauben an einen Gott, den sie als Vater, Sohn und Heiligen Geist verstehen (Dreifaltigkeit).",
+            "Die heilige Schrift ist die Bibel mit dem Alten Testament (weitgehend die hebräische Bibel) und dem Neuen Testament, das vom Leben Jesu und den ersten Christen erzählt. Gotteshaus ist die Kirche. Wichtige Feste sind Weihnachten (Geburt Jesu), Ostern (Auferstehung) und Pfingsten. Wichtige Rituale sind Taufe und Abendmahl bzw. Eucharistie.",
+            "Mit über zwei Milliarden Anhängerinnen und Anhängern ist das Christentum die grösste Religion der Welt. Es gibt viele Konfessionen, etwa römisch-katholisch, evangelisch-reformiert, orthodox und freikirchlich. In der Schweiz gehören knapp 60 Prozent der Bevölkerung einer christlichen Kirche an."]],
+          ["C", "Islam", ["Der Islam entstand im 7. Jahrhundert auf der Arabischen Halbinsel. Musliminnen und Muslime glauben an einen einzigen Gott (arabisch Allah). Sie glauben, dass Gott dem Propheten Mohammed (um 570–632) seine Botschaft offenbart hat. Auch Abraham, Mose und Jesus gelten im Islam als Propheten.",
+            "Die heilige Schrift ist der Koran. Gotteshaus ist die Moschee. Grundlage des religiösen Lebens sind die fünf Säulen: Glaubensbekenntnis, tägliches Gebet, Abgabe für Bedürftige, Fasten im Monat Ramadan und, wenn möglich, die Pilgerfahrt nach Mekka. Wichtige Feste sind das Fest des Fastenbrechens am Ende des Ramadan und das Opferfest.",
+            "Mit rund zwei Milliarden Gläubigen ist der Islam die zweitgrösste Religion der Welt. Die grössten Richtungen sind Sunniten und Schiiten. In der Schweiz leben rund 6 Prozent Musliminnen und Muslime, viele mit Wurzeln im Balkan oder in der Türkei. Wie streng jemand die Regeln befolgt, ist sehr verschieden."]],
+          ["D", "Hinduismus", ["Der Hinduismus ist eine der ältesten Religionen der Welt; seine Wurzeln reichen über 3000 Jahre zurück in den indischen Subkontinent. Er hat keine einzelne Gründerfigur. Viele Hindus sprechen von «Sanatana Dharma», der ewigen Ordnung. Es gibt viele Göttinnen und Götter, etwa Vishnu, Shiva, Ganesha oder Durga. Viele Hindus sehen in ihnen verschiedene Gesichter eines einzigen göttlichen Prinzips (Brahman).",
+            "Wichtige Vorstellungen sind Karma (jede Tat hat Folgen), Wiedergeburt und die Erlösung aus dem Kreislauf der Wiedergeburten. Es gibt viele heilige Schriften, etwa die Veden und die Bhagavad Gita. Verehrt wird im Tempel und zu Hause an einem Hausaltar (Puja). Wichtige Feste sind Diwali (Lichterfest) und Holi (Frühlingsfest der Farben).",
+            "Weltweit gibt es über eine Milliarde Hindus, die meisten in Indien und Nepal. In der Schweiz leben viele tamilische Hindus aus Sri Lanka; es gibt mehrere Tempel."]],
+          ["E", "Buddhismus", ["Der Buddhismus geht auf Siddhartha Gautama zurück, der vor rund 2500 Jahren im heutigen Nepal und Nordindien lebte. Er war ein Prinz, verliess den Palast und suchte nach einem Weg aus dem Leiden. Nach langer Meditation erlangte er die Erleuchtung und wurde zum Buddha («der Erwachte»).",
+            "Im Buddhismus gibt es keinen Schöpfergott. Im Zentrum steht die Lehre Buddhas: Das Leben ist mit Leiden verbunden; Ursache ist Gier und Anhaften; das Leiden kann enden; der Weg dazu ist der Achtfache Pfad (z. B. rechtes Reden, rechtes Handeln, Meditation). Ziel ist das Nirvana, das Ende des Kreislaufs der Wiedergeburten. Gefeiert wird zum Beispiel Vesakh (Geburt, Erleuchtung und Tod Buddhas). Orte der Praxis sind Tempel und Klöster.",
+            "Es gibt verschiedene Richtungen, etwa Theravada in Südostasien und Mahayana in Ostasien und Tibet. Weltweit gibt es mehrere hundert Millionen Buddhistinnen und Buddhisten. In der Schweiz lebt eine grosse tibetische Gemeinschaft; in Rikon (ZH) gibt es seit 1968 ein tibetisches Kloster."]]],
+        regie: "Abzählen A bis E. Jede Gruppe scannt ihren Text mit einem iPad (QR) oder liest ihn am Beamer. Ohne iPads: Texte nacheinander je 3 Minuten zeigen." },
+      { k: "runde", min: 15, t: "Präsentationen", per: 2.5, task: "Jede Gruppe erklärt ihre Religion (höchstens 2½ Minuten). Die anderen notieren Stichworte in eine Tabelle: Entstehung · Glaube · Schrift und Gotteshaus · Feste.",
+        regie: "Pro Gruppe ▸ Timer starten. Reihenfolge A bis E." },
+      { k: "zuordnen", min: 5, t: "Wissens-Check", task: "Zu welcher Religion gehört das? 1 bis 5 Finger.",
+        keys: [["1", "Judentum"], ["2", "Christentum"], ["3", "Islam"], ["4", "Hinduismus"], ["5", "Buddhismus"]],
+        items: [["die Tora", "1"], ["der Koran", "3"], ["der Achtfache Pfad", "5"], ["Diwali, das Lichterfest", "4"], ["Ostern", "2"], ["der Schabbat", "1"], ["der Fastenmonat Ramadan", "3"], ["die Bhagavad Gita", "4"]],
+        regie: "Begriff vorlesen, alle zeigen, dann auflösen." },
+      { k: "exit", min: 3, t: "Exit-Ticket", q: "Welche Religion möchtest du genauer kennenlernen, und warum?", sub: "Ein Satz auf dein Blatt.",
+        regie: "Freiwillig vorlesen lassen." },
+    ] },
+
+  { id: "feste", area: "rel", icon: "🪔", title: "Feste im Jahreslauf", dossier: 49,
+    short: "Weihnachten, Ostern, Pessach, Ramadan, Diwali und Vesakh: Die SuS lernen sechs Feste kennen, entdecken Gemeinsamkeiten wie Licht, Essen und Gemeinschaft und diskutieren, wie eine vielfältige Schule feiert.",
+    goals: ["Wichtige Feste aus fünf Religionen ihrer Bedeutung zuordnen", "Gemeinsamkeiten von Festen erkennen (Licht, Essen, Fasten, Gemeinschaft)", "Begründen, wie eine Schule mit Festen verschiedener Religionen umgehen kann"],
+    lp: "ERG.4.3 · ERG.3.1",
+    sens: "SuS dürfen freiwillig erzählen, welche Feste sie feiern; niemand muss. Die Schulregeln zu Dispensationen an religiösen Feiertagen vorher kurz nachlesen.",
+    extra: ["Warum ist Licht in so vielen Festen wichtig?", "Ist Halloween ein religiöses Fest?", "Warum verschiebt sich das Osterdatum jedes Jahr?"],
+    steps: [
+      { k: "impuls", min: 3, t: "Einstieg", q: "Welches Fest ist dir im Jahr am wichtigsten, und was macht es besonders?", sub: "Religiös oder nicht: Geburtstag, 1. August, Fasnacht … zählen auch.",
+        regie: "Freiwillig 4–6 Antworten sammeln." },
+      { k: "text", min: 7, t: "Sechs Feste", head: "Feste im Jahreslauf",
+        items: [["Weihnachten · Christentum", "Geburt von Jesus; Krippe, Lichter, Geschenke, Gottesdienst. 25. Dezember (orthodox teils 7. Januar)."],
+          ["Ostern · Christentum", "Tod und Auferstehung von Jesus; vorher 40 Tage Fastenzeit. Datum im Frühling, wechselt jedes Jahr."],
+          ["Pessach · Judentum", "Erinnerung an den Auszug aus Ägypten; Sederabend mit symbolischen Speisen, ungesäuertes Brot. Frühling."],
+          ["Ramadan und Fest des Fastenbrechens · Islam", "Fastenmonat: tagsüber kein Essen und Trinken; abends gemeinsames Essen (Iftar). Am Ende ein mehrtägiges Fest mit Besuchen und Süssigkeiten. Datum wandert."],
+          ["Diwali · Hinduismus", "Lichterfest: Sieg des Lichts über die Dunkelheit; Öllampen, Süssigkeiten, Feuerwerk, Verehrung der Göttin Lakshmi. Herbst."],
+          ["Vesakh · Buddhismus", "Geburt, Erleuchtung und Tod Buddhas; Tempelbesuch, Lichter, gute Taten. Vollmond im Mai."]],
+        regie: "Reihum je ein Fest vorlesen lassen." },
+      { k: "zuordnen", min: 5, t: "Welches Fest ist gemeint?", task: "Welches Fest ist gemeint? 1 bis 4 Finger.",
+        keys: [["1", "Diwali"], ["2", "Pessach"], ["3", "Ramadan"], ["4", "Vesakh"]],
+        items: [["Familien stellen kleine Öllampen auf, um das Licht über die Dunkelheit zu feiern.", "1"], ["Man isst ungesäuertes Brot und erinnert an die Befreiung aus der Sklaverei.", "2"],
+          ["Nach Sonnenuntergang trifft man sich zum gemeinsamen Essen.", "3"], ["Man feiert Geburt, Erleuchtung und Tod an einem einzigen Tag.", "4"]],
+        regie: "Beschreibung vorlesen, alle zeigen, dann auflösen." },
+      { k: "karten", min: 5, t: "Was haben die Feste gemeinsam?", q: "Was haben die Feste gemeinsam?", task: "Zu zweit: Findet zu jeder Gemeinsamkeit mindestens ein Fest als Beispiel.",
+        items: ["Licht", "besonderes Essen", "Fasten oder Verzicht", "Gemeinschaft und Familie", "Erinnerung an ein Ereignis"],
+        regie: "Danach kurz auflösen.",
+        lsg: "Licht: Weihnachten, Diwali, Vesakh · Essen: Pessach, Fastenbrechen, Diwali-Süssigkeiten · Fasten: Fastenzeit vor Ostern, Ramadan · Gemeinschaft: alle · Erinnerung: Pessach, Ostern, Vesakh, Weihnachten." },
+      { k: "liste", min: 14, t: "Diskussion in Gruppen", task: "Gruppen à 4–6: Besprecht die Punkte der Reihe nach und notiert Stichworte.",
+        points: [["Warum feiern Menschen überhaupt Feste? Was würde ohne sie fehlen?", "Gemeinschaft, Rhythmus im Jahr, Erinnerung, Freude."],
+          ["In der Schweiz sind Weihnachten und Ostern Feiertage. Ist das fair gegenüber anderen Religionen?", "Tradition gegen Gleichbehandlung."],
+          ["Sollten Schülerinnen und Schüler an hohen Feiertagen ihrer Religion frei bekommen?", "Dispensationen sind möglich; Prüfungsdaten absprechen."],
+          ["Welche nicht religiösen Feste (z. B. 1. August, Fasnacht, Geburtstag) sind euch wichtig, und warum?", "Auch sie stiften Gemeinschaft."]],
+        fazit: "Eine vielfältige Schule feiert so: …", regie: "Herumgehen und zuhören." },
+      { k: "sammeln", min: 7, t: "Wie feiert eine vielfältige Schule?", q: "So feiert eine vielfältige Schule",
+        hint: "Z. B. Festkalender im Schulzimmer, Feste der anderen kennenlernen, Rücksicht bei Prüfungsdaten, gemeinsames Fest für alle.",
+        regie: "Jede Gruppe nennt ihr Fazit." },
+      { k: "exit", min: 3, t: "Exit-Ticket", q: "Welches Fest würdest du gern einmal miterleben, und warum?", sub: "Ein Satz auf dein Blatt.",
+        regie: "Ostern: Sonntag nach dem ersten Vollmond nach Frühlingsbeginn, darum zwischen 22. März und 25. April." },
+    ] },
+];
+const ERG_BY_ID = Object.fromEntries(ERG_TOPICS.map((t) => [t.id, t]));
+
+/* =====================================================================
    Aufgaben-Generatoren (Mathe) – Stufe L 1–6
    ===================================================================== */
 function genKopf(L) {
@@ -2273,7 +2860,7 @@ const RENDER = {};
 function showView(id, opts = {}) {
   if (!opts.noPush && currentView !== id) viewStack.push(currentView);
   if (viewStack.length > 30) viewStack.shift();
-  if (!["question", "est", "pause", "breakout", "words", "logic", "escLead"].includes(id)) stopCountdown();
+  if (!["question", "est", "pause", "breakout", "words", "logic", "escLead", "ergPlay"].includes(id)) stopCountdown();
   if (id !== "question") hideBuzzers();
   if (id !== "krScan") krCamStop();
   currentView = id;
@@ -2413,6 +3000,7 @@ RENDER.home = function () {
   if (G && G.prog && !G.prog.finishedAt) parts.push(`<button class="btn btn-big continue" data-act="openEscHome">▶ Breakout-Room als Gruppe ${G.group} fortsetzen<small>${esc(ESC_BY_ID[G.adv].title)}</small></button>`);
   if (S.kr && !S.kr.finished) parts.push(`<button class="btn btn-big continue" data-act="toKr">▶ Klassenrunde fortsetzen<small>${Object.keys(S.kr.results).length} Ergebnisse eingesammelt</small></button>`);
   if (krResumable()) parts.push(`<button class="btn btn-big continue" data-act="toKrPlay">▶ Als Spieler/in weiterspielen<small>${esc(KP.name)}</small></button>`);
+  if (S.erg && !S.erg.done && ERG_BY_ID[S.erg.t]) parts.push(`<button class="btn btn-big continue" data-act="toErg">▶ ERG-Lektion fortsetzen<small>${esc(ERG_BY_ID[S.erg.t].title)} · Schritt ${S.erg.i + 1}</small></button>`);
   if (S.logic && !S.logic.finished) parts.push(`<button class="btn btn-big continue" data-act="toLogic">▶ Logikrätsel fortsetzen<small>Rätsel ${S.logic.i + 1} von ${S.logic.qs.length}</small></button>`);
   $("#continueBox").innerHTML = parts.length ? `<div class="card" style="display:grid;gap:10px">${parts.join("")}</div>` : "";
 };
@@ -2842,7 +3430,7 @@ function cheatAsk(kind) {
 }
 let cheatTimer = null;
 function cheatShow(kind) {
-  const data = kind === "esc" ? { k: "esc", e: S.esc.adv } : kind === "kr" ? { k: "kr", P: S.kr.P } : quizCheatData();
+  const data = kind === "erg" ? { k: "erg", t: ergSel } : kind === "esc" ? { k: "esc", e: S.esc.adv } : kind === "kr" ? { k: "kr", P: S.kr.P } : quizCheatData();
   let sec = 30;
   openModal(`<h2>🤫 Mit dem Handy scannen</h2>${QR.svg(cheatUrl(data))}
     <p class="hint" style="text-align:center">Schliesst automatisch in <b id="cheatSec">${sec}</b> s.</p>
@@ -2883,6 +3471,8 @@ RENDER.cheat = function () {
     const qs = krBuild(d.P);
     html = `<div class="card cheat-cat"><h2>📱 Klassenrunde</h2>${qs.map((q, i) => q ? `<div class="cheat-row"><span class="v">${i + 1}</span><div>
       <div class="q">${esc(q.q.replace(/<[^>]+>/g, " ").replace(/\s+/g, " "))}</div><div class="a">${esc(q.aText)}</div></div></div>` : "").join("")}</div>`;
+  } else if (d && d.k === "erg" && ERG_BY_ID[d.t]) {
+    html = ergRegieHtml(ERG_BY_ID[d.t]);
   } else html = `<div class="card"><p>Dieser Spickzettel-Link ist ungültig.</p></div>`;
   $("#cheatBody").innerHTML = html;
 };
@@ -4271,6 +4861,265 @@ document.addEventListener("keydown", (e) => {
 });
 
 /* =====================================================================
+   ERG-Lektion: Katalog → Detail → Player (Bausteine) · Regieblatt per QR · Gruppentext per QR
+   Zustand S.erg = { t, i, endAt, rev:{}, col:{}, page:{}, turn:{}, done }
+   ===================================================================== */
+let ergArea = "all", ergSel = null;
+const ergMinutes = (T) => T.steps.reduce((s, st) => s + st.min, 0);
+const ergKinds = (T) => [...new Set(T.steps.map((st) => ERG_KIND_LABEL[st.k]))].filter((k) => !["Impuls", "Exit-Ticket", "Gesprächsregeln", "Sammeln"].includes(k));
+function ergRegieOn() { try { return localStorage.getItem("sv_erg_regie") !== "off"; } catch (e) { return true; } }
+
+RENDER.ergHome = function () {
+  $("#ergAreas").innerHTML = [["all", "Alle"]].concat(ERG_AREAS.map((a) => [a.id, `${a.icon} ${a.name}`])).map(([v, l]) =>
+    `<button class="chip${ergArea === v ? " on" : ""}" data-act="ergArea" data-v="${v}">${l}</button>`).join("");
+  $("#ergTopics").innerHTML = ERG_AREAS.filter((a) => ergArea === "all" || a.id === ergArea).map((a) => {
+    const list = ERG_TOPICS.filter((T) => T.area === a.id);
+    return `<h2 class="erg-area-h">${a.icon} ${a.name}</h2><div class="topic-grid">${list.map((T) => `<button class="topic erg-topic" data-act="ergOpen" data-v="${T.id}">
+      <div class="ic">${T.icon}</div><h3>${esc(T.title)}</h3><p>${esc(T.short)}</p>
+      <p class="erg-meta">${ergMinutes(T)}′ · ${esc(ergKinds(T).join(" · "))}${T.sens ? " · <span class=\"erg-warn\">⚠️ Hinweis</span>" : ""}</p></button>`).join("")}</div>`;
+  }).join("");
+};
+
+RENDER.ergDetail = function () {
+  const T = ERG_BY_ID[ergSel];
+  if (!T) { showView("ergHome", { noPush: true }); return; }
+  $("#ergDetTitle").textContent = `${T.icon} ${T.title}`;
+  const area = ERG_AREAS.find((a) => a.id === T.area);
+  $("#ergDetBody").innerHTML = `<div class="card">
+      <p style="font-size:1.1rem;margin-top:0">${esc(T.short)}</p>
+      <span class="field-label">Lernziele: Die SuS können …</span>
+      <ul style="margin:0">${T.goals.map((g) => `<li>${esc(g)}</li>`).join("")}</ul>
+      <p class="hint">${area.icon} ${area.name} · Lehrplan 21: ${esc(T.lp)} · ${ergMinutes(T)} Minuten · nach Einheit ${T.dossier} des ERG-Dossiers</p>
+      <p class="hint"><b>Material:</b> Beamer, Wandtafel und ein Blatt Papier pro Person. Keine Kopien nötig.</p>
+    </div>
+    ${T.sens ? `<div class="erg-sens"><b>⚠️ Hinweis für die Lehrperson</b><p>${esc(T.sens)}</p><p class="small">${esc(ERG_HELP)}</p></div>` : ""}
+    <div class="card"><h2>Ablauf</h2>
+      <div class="erg-plan">${T.steps.map((st, i) => `<div class="erg-plan-row"><span class="m">${st.min}′</span>
+        <span><b>${i + 1}. ${esc(st.t)}</b><span class="muted small"> · ${ERG_KIND_LABEL[st.k]}</span><br><span class="muted small">${esc(st.regie)}</span></span></div>`).join("")}</div>
+    </div>
+    <div class="btn-row">
+      <button class="btn btn-primary btn-big" style="flex:2" data-act="ergStart">▶ Lektion starten</button>
+      <button class="btn btn-big" style="flex:1" data-act="ergRegie">📋 Regieblatt aufs Handy</button>
+    </div>`;
+};
+
+function ergStart(id) {
+  S.erg = { t: id, i: 0, endAt: null, rev: {}, col: {}, page: {}, turn: {}, done: false };
+  save();
+  viewStack = viewStack.filter((v) => v !== "ergPlay");
+  showView("ergPlay");
+}
+const ERG_RULES = ["Es gibt keine falschen Meinungen, aber Begründungen sind Pflicht: «Ich denke …, weil …»",
+  "Wir gehen auf die Vorrednerin oder den Vorredner ein: «Ich sehe das anders als …, weil …»",
+  "Wir lassen einander ausreden und lachen niemanden aus. Niemand muss Persönliches erzählen."];
+const LAMP = { g: "🟢", y: "🟡", r: "🔴" };
+
+function ergRevBtn(key, label) {
+  return S.erg.rev[key] ? "" : `<button class="btn btn-outline" data-act="ergRev" data-k="${key}">${label}</button>`;
+}
+const ERG_RENDER = {
+  regeln: () => `<p class="q-text">So reden wir heute miteinander</p>
+    <ol class="erg-rules">${ERG_RULES.map((r) => `<li>${esc(r)}</li>`).join("")}</ol>`,
+  impuls: (st, i) => `<p class="q-text">${esc(st.q)}</p>${st.sub ? `<p class="unit-hint">${esc(st.sub)}</p>` : ""}
+    ${st.opts ? `<div class="erg-opts">${st.opts.map((o, j) => `<span><b>${j + 1}</b>${esc(o)}</span>`).join("")}</div>` : ""}
+    ${st.lsg ? (S.erg.rev[i + ":l"] ? `<div class="answer"><span class="lbl">Auflösung</span>${esc(st.lsg)}</div>` : `<div class="q-controls">${ergRevBtn(i + ":l", "Auflösen")}</div>`) : ""}`,
+  karten: (st, i) => `<p class="q-text">${esc(st.q)}</p><p class="unit-hint">${esc(st.task)}</p>
+    <div class="erg-cards">${st.items.map((it, j) => `<span><b>${st.letters ? "ABCDEFGH"[j] : j + 1}</b>${esc(it)}</span>`).join("")}</div>
+    ${st.lsg ? (S.erg.rev[i + ":l"] ? `<p class="info-box">💡 ${esc(st.lsg)}</p>` : `<div class="q-controls">${ergRevBtn(i + ":l", "💡 Auflösung / Hinweis")}</div>`) : ""}`,
+  text: (st) => `<h2 class="erg-head">${esc(st.head)}</h2>${(st.paras || []).map((p) => `<p class="erg-p">${esc(p)}</p>`).join("")}
+    ${st.items ? `<div class="erg-items">${st.items.map(([h, b]) => `<div><b>${esc(h)}</b><span>${esc(b)}</span></div>`).join("")}</div>` : ""}
+    ${st.after ? `<p class="erg-p">${esc(st.after)}</p>` : ""}
+    ${st.qs ? `<div class="erg-qs"><b>Fragen</b><ol>${st.qs.map((q) => `<li>${esc(q)}</li>`).join("")}</ol></div>` : ""}`,
+  story: (st, i) => {
+    const shown = Math.min(st.paras.length, S.erg.page[i] || 1);
+    return `<h2 class="erg-head">📖 ${esc(st.head)}</h2>${st.paras.slice(0, shown).map((p, j) => `<p class="erg-p${j === shown - 1 && shown > 1 ? " erg-new" : ""}">${esc(p)}</p>`).join("")}
+      ${shown < st.paras.length ? `<div class="q-controls"><button class="btn btn-outline" data-act="ergPage">▸ weiterlesen (${shown}/${st.paras.length})</button></div>`
+        : `<p class="big-prompt" style="margin:18px 0 0">${esc(st.ask)}</p>`}`;
+  },
+  zuordnen: (st, i) => {
+    const key = (k) => st.keys.find((x) => x[0] === k)[1];
+    return `<p class="q-text" style="font-size:clamp(1.2rem,2.6vw,2rem)">${esc(st.task)}</p>
+      <div class="erg-keys">${st.keys.map(([k, l]) => `<span><b>${k}</b>${esc(l)}</span>`).join("")}</div>
+      <div class="erg-assign">${st.items.map(([txt, k, note], j) => {
+        const r = S.erg.rev[`${i}:${j}`];
+        return `<div class="erg-assign-row${r ? " done" : ""}"><span class="n">${j + 1}</span><span class="t">${esc(txt)}${r && note ? `<small>${esc(note)}</small>` : ""}</span>
+          ${r ? `<span class="erg-sol"><b>${k}</b>${esc(key(k))}</span>` : `<button class="btn btn-ghost" data-act="ergRev" data-k="${i}:${j}">Auflösen</button>`}</div>`;
+      }).join("")}</div>
+      ${st.items.some((_, j) => !S.erg.rev[`${i}:${j}`]) ? `<div class="q-controls">${`<button class="btn btn-ghost small" data-act="ergRevAll" data-n="${st.items.length}">Alle auflösen</button>`}</div>` : ""}`;
+  },
+  ampel: (st, i) => `<p class="q-text" style="font-size:clamp(1.2rem,2.6vw,2rem)">${esc(st.task)}</p>
+    <div class="erg-assign">${st.items.map(([txt, c, note], j) => {
+      const r = S.erg.rev[`${i}:${j}`];
+      return `<div class="erg-assign-row${r ? " done" : ""}"><span class="n">${j + 1}</span><span class="t">${esc(txt)}${r && note ? `<small>${esc(note)}</small>` : ""}</span>
+        ${r ? `<span class="erg-lamp">${c ? LAMP[c] : "–"}</span>` : `<button class="btn btn-ghost" data-act="ergRev" data-k="${i}:${j}">Auflösen</button>`}</div>`;
+    }).join("")}</div>`,
+  linie: (st) => `<p class="q-text">${esc(st.q)}</p>
+    ${st.corners ? `<div class="erg-corners">${st.corners.map(([w, l]) => `<div><span>${esc(w)}</span><b>${esc(l)}</b></div>`).join("")}</div>`
+      : `<div class="erg-line"><div class="pole"><span>Fensterseite</span><b>A · ${esc(st.a)}</b></div><div class="mid">◀ dazwischen ist alles möglich ▶</div><div class="pole"><span>Türseite</span><b>B · ${esc(st.b)}</b></div></div>`}
+    <p class="unit-hint">${st.second ? "Stellt euch neu auf. Wer hat seine Meinung geändert, und warum?" : "Stellt euch auf. Wer möchte begründen, warum er oder sie dort steht?"}</p>`,
+  liste: (st) => `<p class="unit-hint" style="margin-top:0">${esc(st.task)}</p>
+    ${st.choose ? `<p class="pill pill-strong" style="display:inline-block">${st.choose} Fragen auswählen</p>` : ""}
+    <ol class="erg-list">${st.points.map(([p]) => `<li>${esc(p)}</li>`).join("")}</ol>
+    ${st.fazit ? `<div class="erg-fazit">✍️ Fazit: ${esc(st.fazit)}</div>` : ""}`,
+  sammeln: (st, i) => {
+    const items = S.erg.col[i] || [];
+    const cols = st.cols || [null];
+    return `<p class="q-text">${esc(st.q)}</p>
+      <div class="erg-collect" style="--cols:${cols.length}">${cols.map((c, ci) => `<div>${c ? `<h3>${esc(c)}</h3>` : ""}<ul>${items.map((x, j) => x[0] === ci ? `<li>${esc(x[1])}<button class="erg-x" data-act="ergColDel" data-j="${j}" aria-label="Löschen">✕</button></li>` : "").join("")}</ul></div>`).join("")}</div>
+      <div class="erg-add">${cols.length > 1 ? `<select id="ergColSel" aria-label="Spalte">${cols.map((c, ci) => `<option value="${ci}">${esc(c)}</option>`).join("")}</select>` : ""}
+        <input id="ergColIn" maxlength="120" autocomplete="off" placeholder="Stichwort eintippen (oder an die Wandtafel)" aria-label="Stichwort">
+        <button class="btn btn-primary" data-act="ergColAdd">＋</button></div>`;
+  },
+  runde: (st, i) => {
+    const n = S.erg.turn[i] || 0;
+    return `<p class="unit-hint" style="margin-top:0">${esc(st.task)}</p>
+      <p class="big-prompt" style="margin:14px 0">${n ? `Gruppe ${n} präsentiert` : "Wer beginnt?"}</p>
+      <div class="q-controls btn-row" style="flex-direction:row;justify-content:center">
+        <button class="btn btn-primary" data-act="ergTurn">${n ? `▶ Nächste Gruppe (${n + 1})` : "▶ Gruppe 1 starten"}</button></div>`;
+  },
+  reveal: (st, i) => `<h2 class="erg-head">${esc(st.head)}</h2><p class="erg-p">${esc(st.teaser)}</p>
+    ${S.erg.rev[i + ":r"] ? st.paras.map((p) => `<p class="erg-p erg-new">${esc(p)}</p>`).join("") : `<div class="q-controls">${ergRevBtn(i + ":r", "▸ " + esc(st.btn))}</div>`}`,
+  texte: (st, i) => `<p class="unit-hint" style="margin-top:0">${esc(st.task)}</p>
+    <div class="erg-groups">${st.texts.map(([k, title], j) => `<button class="erg-group" data-act="ergText" data-j="${j}"><b>${k}</b><span>${esc(title)}</span><small>Text zeigen · QR</small></button>`).join("")}</div>
+    <div class="erg-qs"><b>Stichworte zu diesen Fragen</b><ol>${st.qs.map((q) => `<li>${esc(q)}</li>`).join("")}</ol></div>`,
+  exit: (st) => `<p class="erg-exit-lbl">🎟️ Exit-Ticket</p><p class="q-text">${esc(st.q)}</p>${st.sub ? `<p class="unit-hint">${esc(st.sub)}</p>` : ""}`,
+};
+
+RENDER.ergPlay = function () {
+  const e = S.erg, T = e && ERG_BY_ID[e.t];
+  if (!T) { showView("ergHome", { noPush: true }); return; }
+  $("#ergPlayTitle").textContent = `${T.icon} ${T.title}`;
+  $("#ergSteps").innerHTML = T.steps.map((st, i) => `<button class="phase-step${i === e.i ? " on" : i < e.i ? " done" : ""}" data-act="ergGo" data-i="${i}">${i + 1}. ${esc(st.t)}</button>`).join("");
+  if (e.done) {
+    $("#ergBody").innerHTML = `<div class="q-card" style="text-align:center"><p class="word-big" style="margin:6px 0">✓ Geschafft!</p>
+      <p style="font-size:1.2rem">Noch Zeit übrig? Weiterführende Fragen für ein kurzes Klassengespräch:</p>
+      <ul class="erg-extra">${T.extra.map((q) => `<li>${esc(q)}</li>`).join("")}</ul>
+      <div class="btn-row" style="justify-content:center"><button class="btn btn-primary" data-act="ergHomeBtn">Andere Lektion wählen</button><button class="btn" data-act="home">Zur Startseite</button></div></div>`;
+    $("#ergNav").innerHTML = "";
+    stopCountdown();
+    return;
+  }
+  const st = T.steps[e.i];
+  const sec = st.k === "runde" ? st.per * 60 : st.min * 60;
+  $("#ergBody").innerHTML = `<div class="q-card erg-step">
+      <div class="q-head"><span class="pill pill-strong">${e.i + 1} / ${T.steps.length} · ${ERG_KIND_LABEL[st.k]}</span><span class="pill">${st.min} Min.</span></div>
+      ${ERG_RENDER[st.k](st, e.i)}
+      <div class="erg-timer">${e.endAt ? `<div class="countdown" id="ergCd"><div class="cd-bar"><div class="cd-fill"></div></div><span class="cd-num">${fmtClock(sec)}</span></div>`
+        : st.k === "runde" ? "" : `<button class="btn btn-ghost" data-act="ergTimer">⏱ ${fmtClock(sec)} starten</button>`}</div>
+    </div>
+    ${ergRegieOn() ? `<p class="erg-regie">👩‍🏫 <b>Lehrperson:</b> ${esc(st.regie)} <button class="btn btn-ghost small" data-act="ergRegieToggle">ausblenden</button></p>`
+      : `<p class="erg-regie off"><button class="btn btn-ghost small" data-act="ergRegieToggle">👩‍🏫 Hinweis für die Lehrperson zeigen</button></p>`}`;
+  const last = e.i + 1 >= T.steps.length;
+  $("#ergNav").innerHTML = `<button class="btn" data-act="ergPrev" ${e.i ? "" : "disabled"}>◂ Zurück</button>
+    <button class="btn btn-primary" style="flex:1" data-act="ergNext">${last ? "Lektion beenden ✓" : `Weiter: ${esc(T.steps[e.i + 1].t)} ▸`}</button>`;
+  if (e.endAt) startCountdown(sec, "ergCd", () => toast("Zeit um!"), e.endAt);
+  else stopCountdown();
+  const inp = $("#ergColIn"); if (inp) inp.addEventListener("keydown", (ev) => { if (ev.key === "Enter") { ev.preventDefault(); ACTIONS.ergColAdd(); } });
+};
+function ergGo(i) {
+  const e = S.erg, T = ERG_BY_ID[e.t];
+  e.i = clamp(i, 0, T.steps.length - 1); e.endAt = null; e.done = false;
+  save(); RENDER.ergPlay(); window.scrollTo(0, 0);
+}
+function ergShowText(j) {
+  const e = S.erg, st = ERG_BY_ID[e.t].steps[e.i], [k, title, paras] = st.texts[j];
+  const url = appBaseUrl() + `#ergt=${e.t}.${e.i}.${j}`;
+  openModal(`<h2>Gruppe ${k}: ${esc(title)}</h2>
+    <div class="erg-modal-text">${paras.map((p) => `<p>${esc(p)}</p>`).join("")}</div>
+    <p class="hint" style="text-align:center">Mit dem iPad der Gruppe scannen, dann steht der Text dort:</p>${QR.svg(url)}
+    <div class="btn-row"><button class="btn btn-primary" data-act="closeModal">Schliessen</button></div>`);
+}
+
+/* Gruppentext auf dem SuS-iPad (#ergt=thema.schritt.text) – zeigt nur den Text, speichert nichts */
+let ergTextRef = null;
+function readErgTextHash() {
+  const m = /^#ergt=([a-z]+)\.(\d+)\.(\d+)$/.exec(location.hash);
+  if (!m) return null;
+  const T = ERG_BY_ID[m[1]], st = T && T.steps[+m[2]], tx = st && st.texts && st.texts[+m[3]];
+  return tx ? { st, tx } : { bad: true };
+}
+RENDER.ergText = function () {
+  const r = ergTextRef;
+  $("#ergTextBody").innerHTML = !r || r.bad ? `<div class="card"><p>Dieser Link ist ungültig. Bitte die App neu laden und nochmals scannen.</p></div>`
+    : `<div class="q-card"><p class="pill pill-strong" style="display:inline-block">Gruppe ${esc(r.tx[0])}</p><h2 class="erg-head">${esc(r.tx[1])}</h2>
+      ${r.tx[2].map((p) => `<p class="erg-p">${esc(p)}</p>`).join("")}
+      <div class="erg-qs"><b>Notiert Stichworte zu diesen Fragen</b><ol>${r.st.qs.map((q) => `<li>${esc(q)}</li>`).join("")}</ol></div>
+      <p class="hint">${esc(r.st.task)}</p></div>`;
+};
+
+/* Regieblatt fürs Handy der Lehrperson (über den Spickzettel-Mechanismus, #lsg=…) */
+function ergRegieHtml(T) {
+  const sol = (st) => {
+    if (st.k === "zuordnen") return st.items.map(([t, k, n]) => `${esc(t)} → <b>${esc(st.keys.find((x) => x[0] === k)[1])}</b>${n ? ` (${esc(n)})` : ""}`).join("<br>");
+    if (st.k === "ampel") return st.items.map(([t, c, n]) => `${c ? LAMP[c] : "–"} ${esc(t)}${n ? ` (${esc(n)})` : ""}`).join("<br>");
+    if (st.k === "liste") return st.points.map(([p, h]) => `• ${esc(p)}${h ? `<br><span class="muted">→ ${esc(h)}</span>` : ""}`).join("<br>");
+    if (st.k === "reveal") return st.paras.map(esc).join("<br>");
+    if (st.k === "texte") return st.texts.map(([k, t]) => `Gruppe ${k}: ${esc(t)}`).join(" · ");
+    return esc(st.lsg || st.hint || "");
+  };
+  return `<div class="card cheat-cat"><h2>${T.icon} ${esc(T.title)}</h2>
+    <p class="small">${ergMinutes(T)} Minuten · Lehrplan 21: ${esc(T.lp)} · Material: Beamer, Wandtafel, ein Blatt pro Person</p>
+    ${T.sens ? `<div class="erg-sens"><b>⚠️ Hinweis</b><p>${esc(T.sens)}</p><p class="small">${esc(ERG_HELP)}</p></div>` : ""}
+    ${T.steps.map((st, i) => { const s = sol(st); return `<div class="cheat-row"><span class="v">${st.min}′</span><div>
+      <div class="q"><b>${i + 1}. ${esc(st.t)}</b> · ${ERG_KIND_LABEL[st.k]}</div><div>${esc(st.regie)}</div>${s ? `<div class="a erg-cheat-sol">${s}</div>` : ""}</div></div>`; }).join("")}
+    <div class="cheat-row"><span class="v">⏩</span><div><div class="q"><b>Restzeit: weiterführende Fragen</b></div><div>${T.extra.map(esc).join("<br>")}</div></div></div></div>`;
+}
+function ergRegieAsk() {
+  openModal(`<h2>📋 Regieblatt aufs Handy</h2>
+    <p>Gleich erscheint ein QR-Code mit dem ganzen Ablauf, allen Hinweisen und Lösungen. Scanne ihn mit der Kamera deines Handys.</p>
+    <p><b>Tipp:</b> Vorher die Bildschirmsynchronisierung beenden oder den Beamer stumm schalten, damit die Lösungen nicht sichtbar sind.</p>
+    <div class="btn-row"><button class="btn" data-act="closeModal">Abbrechen</button><button class="btn btn-primary" data-act="cheatShow" data-k="erg">QR zeigen</button></div>`);
+}
+
+const ERG_ACTIONS = {
+  openErg: () => { closeModal(); showView("ergHome"); },
+  ergArea: (b) => { ergArea = b.dataset.v; RENDER.ergHome(); },
+  ergOpen: (b) => { ergSel = b.dataset.v; showView("ergDetail"); },
+  ergStart: () => {
+    if (S.erg && !S.erg.done && S.erg.t !== ergSel && S.erg.i > 0) {
+      openModal(`<h2>Neue Lektion starten?</h2><p>Die laufende Lektion «${esc(ERG_BY_ID[S.erg.t].title)}» wird beendet.</p>
+        <div class="btn-row"><button class="btn" data-act="closeModal">Abbrechen</button><button class="btn btn-primary" data-act="ergStartYes">Starten</button></div>`);
+    } else if (S.erg && !S.erg.done && S.erg.t === ergSel) showView("ergPlay");
+    else ergStart(ergSel);
+  },
+  ergStartYes: () => { closeModal(); ergStart(ergSel); },
+  ergRegie: () => ergRegieAsk(),
+  ergRegieBtn: () => { ergSel = S.erg.t; ergRegieAsk(); },
+  toErg: () => showView("ergPlay"),
+  ergHomeBtn: () => { viewStack = ["home"]; showView("ergHome", { noPush: true }); },
+  ergBack: () => { ergSel = S.erg ? S.erg.t : ergSel; showView("ergDetail"); },
+  ergGo: (b) => ergGo(Number(b.dataset.i)),
+  ergPrev: () => ergGo(S.erg.i - 1),
+  ergNext: () => {
+    const e = S.erg, T = ERG_BY_ID[e.t];
+    if (e.i + 1 >= T.steps.length) { e.done = true; e.endAt = null; save(); fanfare(); RENDER.ergPlay(); window.scrollTo(0, 0); }
+    else ergGo(e.i + 1);
+  },
+  ergTimer: () => { const e = S.erg, st = ERG_BY_ID[e.t].steps[e.i]; e.endAt = Date.now() + st.min * 60000; save(); RENDER.ergPlay(); },
+  ergTurn: () => {
+    const e = S.erg, st = ERG_BY_ID[e.t].steps[e.i];
+    e.turn[e.i] = (e.turn[e.i] || 0) + 1; e.endAt = Date.now() + st.per * 60000; save(); beep(660, 0.12, "triangle"); RENDER.ergPlay();
+  },
+  ergRev: (b) => { S.erg.rev[b.dataset.k] = true; save(); RENDER.ergPlay(); },
+  ergRevAll: (b) => { for (let j = 0; j < Number(b.dataset.n); j++) S.erg.rev[`${S.erg.i}:${j}`] = true; save(); RENDER.ergPlay(); },
+  ergPage: () => { const e = S.erg; e.page[e.i] = (e.page[e.i] || 1) + 1; save(); RENDER.ergPlay(); },
+  ergColAdd: () => {
+    const inp = $("#ergColIn"), v = inp && inp.value.trim();
+    if (!v) return;
+    const e = S.erg, sel = $("#ergColSel");
+    (e.col[e.i] = e.col[e.i] || []).push([sel ? Number(sel.value) : 0, v]);
+    const keep = sel ? sel.value : null;
+    save(); RENDER.ergPlay();
+    if (keep != null) $("#ergColSel").value = keep;
+    $("#ergColIn").focus();
+  },
+  ergColDel: (b) => { S.erg.col[S.erg.i].splice(Number(b.dataset.j), 1); save(); RENDER.ergPlay(); },
+  ergText: (b) => ergShowText(Number(b.dataset.j)),
+  ergRegieToggle: () => { try { localStorage.setItem("sv_erg_regie", ergRegieOn() ? "off" : "on"); } catch (e) {} RENDER.ergPlay(); },
+  ergTextClose: () => { history.replaceState(null, "", appBaseUrl()); ergTextRef = null; viewStack = []; showView("home", { noPush: true }); },
+};
+
+/* =====================================================================
    Pause und Siegerehrung
    ===================================================================== */
 let pauseOrder = [];
@@ -4312,6 +5161,7 @@ function openQuick() {
     <div class="chips">${[7, 8, 9].map((v) => `<button class="chip${S.stufe === v ? " on" : ""}" data-act="quickStufe" data-v="${v}">${v}. Klasse</button>`).join("")}</div>
     <span class="field-label">Welches Fach? <span class="muted small">(Teamquiz)</span></span>
     <div class="chips">${FOCI.map((f) => `<button class="chip${(S.quickFocus || "mix") === f.id ? " on" : ""}" data-act="quickFocus" data-v="${f.id}">${f.name}</button>`).join("")}</div>
+    <p class="hint">Für ERG gibt es eigene Lektionen mit Diskussionen: <button class="btn btn-ghost small" style="min-height:0;padding:2px 6px" data-act="openErg">🕊️ ERG-Lektion wählen</button></p>
     <span class="field-label">Wie viele Teams?</span>
     <span class="stepper"><button data-act="quickTeams" data-d="-1" aria-label="Ein Team weniger">−</button><span>${S.teams.length}</span><button data-act="quickTeams" data-d="1" aria-label="Ein Team mehr">+</button></span>
     <p class="hint">Ablauf: Teams bilden (5′) · Teamquiz (20′) · Schätzduell zum Allgemeinwissen (12′) · Siegerehrung (4′). Die App sagt dir bei jedem Schritt, was zu tun ist.</p>
@@ -4460,7 +5310,7 @@ const ACTIONS = {
   pauseNext: () => { if (!pauseOrder.length) pauseOrder = shuffle(PAUSE_PROMPTS); $("#pausePrompt").textContent = pauseOrder.pop(); },
   openPodium: () => showView("podium"),
 };
-Object.assign(ACTIONS, FORMAT_ACTIONS, ESCAPE_ACTIONS, KR_ACTIONS, {
+Object.assign(ACTIONS, ERG_ACTIONS, FORMAT_ACTIONS, ESCAPE_ACTIONS, KR_ACTIONS, {
   escPlayBack: () => { if (escCtx && escCtx.central) ACTIONS.escBackLead(); else { viewStack = []; showView("home", { noPush: true }); } },
 });
 document.addEventListener("click", (e) => {
@@ -4478,7 +5328,9 @@ if (!document.fullscreenEnabled) $$("[data-fs]").forEach((b) => { b.hidden = tru
 
 KP = krLoadPlayer();
 cheatData = readCheatHash();
-if (cheatData) showView("cheat", { noPush: true });
+ergTextRef = readErgTextHash();
+if (ergTextRef) showView("ergText", { noPush: true });
+else if (cheatData) showView("cheat", { noPush: true });
 else if (readKrParam()) showView("krPlay", { noPush: true });
 else if (readJoinParams()) {
   // laufende Gruppe mit demselben Abenteuer weiterführen, sonst Gruppennummer wählen

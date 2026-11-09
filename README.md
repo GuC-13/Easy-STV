@@ -13,6 +13,13 @@ Ein Gerät am Beamer genügt. Keine Anmeldung, keine Schülerdaten, funktioniert
 Fächer: Gemischt, Allgemeinwissen, Mathe & Logik, Deutsch, Französisch, Englisch, Natur & Technik,
 Geografie & Geschichte, Medien & Informatik.
 
+**🕊️ ERG-Lektion** (Ethik, Religionen, Gemeinschaft): Thema aus dem Katalog wählen (12 Themen nach dem ERG-Dossier,
+mit Beschrieb, Lernzielen und Ablauf), **Lektion starten**. Die App führt durch 45 Minuten mit Impulsfragen, Geschichten,
+Positionslinie, Diskussion in Gruppen und Exit-Ticket: nur Beamer, Wandtafel und ein Blatt Papier, keine Kopien.
+**📋 Regieblatt** (Ablauf, Hinweise, Lösungen) per QR aufs eigene Handy. Bei «Fünf Religionen» holen sich die Gruppen
+ihren Text per QR aufs iPad. Neue Themen und Schritte nur ans Ende von `ERG_TOPICS` bzw. `steps` anhängen
+(die QR-Links verweisen auf Thema und Position).
+
 Wer selber zusammenstellen will (30/90 Minuten, kreative Lektionen, Breakout-Room), öffnet
 **Mehr: Klasse, Teams und alle Spiele einzeln** und wählt **🧭 Lektion planen** oder ein einzelnes Spiel:
 
@@ -26,6 +33,7 @@ Wer selber zusammenstellen will (30/90 Minuten, kreative Lektionen, Breakout-Roo
 | 🕵️ Wer bin ich? | Hinweis um Hinweis |
 | 🧠 Logikrätsel | Knobeln im Team |
 | 🚪 Breakout-Room | Rätselstationen, Tür für Tür (auch zum Ausdrucken) |
+| 🕊️ ERG-Lektion | Fertige ERG-Lektionen ohne Kopien, Thema aus dem Katalog |
 
 **📋 Alle Fragen auf einen Blick:** [FRAGEN.md](FRAGEN.md), mit Anzahl pro Fach, Kategorie und Schwierigkeit.
 Nach Änderungen an den Fragen neu erzeugen: `node tools/fragen-tabelle.mjs`.
