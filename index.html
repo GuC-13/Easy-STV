@@ -596,7 +596,7 @@
     </details>
 
     <p class="privacy">🔒 Die App speichert nur Teamnamen und Punkte auf diesem Gerät, keine Namen von Schülerinnen und Schülern. Sie funktioniert auch offline.</p>
-    <div id="appVersionLabel">v15 · 2026-11-09</div>
+    <div id="appVersionLabel">v16 · 2026-12-07</div>
   </section>
 
   <!-- Lektions-Assistent -->
@@ -2653,6 +2653,60 @@ const ERG_TOPICS = [
         regie: "Jede Gruppe nennt ihr Fazit." },
       { k: "exit", min: 3, t: "Exit-Ticket", q: "Welches Fest würdest du gern einmal miterleben, und warum?", sub: "Ein Satz auf dein Blatt.",
         regie: "Ostern: Sonntag nach dem ersten Vollmond nach Frühlingsbeginn, darum zwischen 22. März und 25. April." },
+    ] },
+  { id: "mobbing", area: "gem", icon: "🛑", title: "Mobbing: Wer schaut hin?",
+    short: "Streit, Spass oder Mobbing? Die SuS schätzen Situationen ein, lernen die Merkmale von Mobbing und die Rollen in der Gruppe kennen und überlegen an der Geschichte «Der Chat ohne Elena», was Zuschauende tun können.",
+    goals: ["Mobbing von Streit und Spass unterscheiden (wiederholt, Kräfteungleichgewicht, Absicht)", "Die Rollen bei Mobbing (Täter, Mitläufer, Zuschauende, Verteidiger) an einem Beispiel erkennen", "Wege nennen, wie man als Zuschauende oder Betroffene Hilfe holt, ohne sich selbst zu gefährden"],
+    lp: "ERG.5.3 · ERG.2.2",
+    sens: "Mobbing kann in dieser Klasse gerade passieren. Keine Namen und keine echten Fälle im Plenum, nur über die erfundene Geschichte sprechen. Niemand muss erzählen, ob er oder sie betroffen ist. Hinweise auf echtes Mobbing nach der Lektion der Klassenlehrperson melden.",
+    extra: ["Ist es schon Mobbing, wenn jemand bei jedem Fehler ausgelacht wird?", "Warum hören Mobbende oft auf, wenn die Zuschauenden nicht mehr mitmachen?", "Kann man Mobbing auch durch Schweigen und Wegschauen unterstützen?"],
+    steps: [
+      { k: "regeln", min: 2, t: "So reden wir heute", regie: "Regeln vorlesen und ergänzen: Heute nennen wir keine Namen aus unserer Schule." },
+      { k: "impuls", min: 3, t: "Einstieg", q: "Was ist der Unterschied zwischen einem Streit und Mobbing?",
+        sub: "Denk kurz allein nach. Dann sammeln wir Ideen.", regie: "3–4 Ideen mündlich sammeln, noch nicht bewerten. Die Auflösung kommt im Kurz-Input." },
+      { k: "ampel", min: 6, t: "Spass, Streit oder Mobbing?", task: "Was ist das? Daumen hoch = grün (Spass unter Gleichen), Daumen quer = gelb (Streit oder Konflikt), Daumen runter = rot (Mobbing).",
+        items: [["Zwei Freunde nennen sich gegenseitig «Lauch» und lachen beide darüber.", "g", "Spass, solange beide lachen und es sofort aufhört, wenn einer nicht mehr will."],
+          ["Mira und Sara streiten sich heftig wegen eines Posts. Am nächsten Tag reden sie nicht miteinander.", "y", "Streit unter Gleichstarken. Unangenehm, aber kein Mobbing."],
+          ["Seit Wochen setzt sich in der Mensa niemand zu Luca. Wenn er kommt, stehen alle auf.", "r", "Ausgrenzen ist auch Mobbing, ganz ohne böses Wort."],
+          ["Ein Schüler wird in der Pause einmal geschubst, weil er sich vorgedrängt hat.", "y", "Nicht in Ordnung, aber einmalig: ein Konflikt. Passiert es täglich, wird es Mobbing."],
+          ["Bei jedem Fehler von Amir macht die halbe Klasse «Oooh» und verdreht die Augen, seit Monaten.", "r", "Wiederholt, viele gegen einen: Mobbing."],
+          ["Jemand erstellt einen Fake-Account mit Fotos von Nora und postet peinliche Sprüche.", "r", "Cybermobbing. Kann strafbar sein, z. B. als Ehrverletzung."]],
+        regie: "Situation vorlesen, alle zeigen gleichzeitig. Bei Uneinigkeit 1–2 Begründungen: «Was müsste anders sein, damit es rot wird?»" },
+      { k: "text", min: 5, t: "Was ist Mobbing?", head: "Was ist Mobbing?",
+        paras: ["Streit gehört zum Leben. Mobbing ist etwas anderes. Fachleute sprechen von Mobbing, wenn drei Dinge zusammenkommen:"],
+        items: [["Wiederholt und über längere Zeit", "Es passiert nicht einmal, sondern immer wieder, über Wochen oder Monate."],
+          ["Ungleiche Kräfte", "Eine Person steht allein gegen eine oder mehrere andere und kann sich kaum wehren."],
+          ["Absicht", "Die Person soll verletzt, lächerlich gemacht oder ausgeschlossen werden."]],
+        after: "Mobbing kann körperlich (schubsen, Sachen kaputtmachen), mit Worten (beleidigen, auslachen), durch Ausgrenzen (nicht mitspielen lassen, Gerüchte) oder online (Cybermobbing) passieren. Fast immer sind viele beteiligt: Täter, Mitläufer, die mitlachen, Zuschauende, die schweigen, und manchmal Verteidiger, die helfen. Darum sagen Fachleute: Mobbing ist ein Problem der ganzen Gruppe. Und: Wer gemobbt wird, ist nie selbst schuld.",
+        qs: ["Woran erkennst du, dass ein Streit zu Mobbing wird?", "Warum ist Mobbing ein Problem der ganzen Gruppe?"],
+        regie: "Vorlesen lassen, die zwei Fragen mündlich klären. Kurz auf die Ampel zurückschauen: Passt unsere Einschätzung?" },
+      { k: "story", min: 5, t: "Der Chat ohne Elena", head: "Der Chat ohne Elena",
+        paras: ["Nach den Herbstferien kommt Elena neu in die 1. Sek. Sie spricht mit einem leichten Akzent und ist eher still. In der ersten Woche macht Dario ihre Aussprache nach. Ein paar lachen.",
+          "Kurz darauf erstellt Dario einen Gruppenchat mit dem Namen «1b ohne E». Fast die ganze Klasse ist drin. Dort tauchen Fotos von Elena auf, heimlich im Unterricht gemacht und mit Stickern verziert.",
+          "Jonas findet das nicht lustig. Trotzdem schickt er manchmal ein Lach-Emoji, weil er Angst hat, sonst selbst dranzukommen. Selin liest alles mit, schreibt aber nie etwas.",
+          "Nach sechs Wochen sitzt Elena in den Pausen allein und fehlt oft. Einmal findet sie ihren Turnsack im Abfalleimer. Nur Mehmet setzt sich in der Pause zu ihr und fragt, wie es ihr geht. Am nächsten Tag steht im Chat: «Mehmet hat eine neue Freundin 😂».",
+          "Am Abend sitzt Jonas vor dem Handy. Im Chat ist ein neues Foto von Elena. Darunter stehen schon 14 Lach-Emojis."],
+        ask: "Was kann Jonas jetzt tun?", regie: "Abschnitt für Abschnitt vorlesen (▸ weiter). Die Geschichte ist erfunden." },
+      { k: "zuordnen", min: 4, t: "Welche Rolle ist das?", task: "Täter, Mitläufer, Zuschauende oder Verteidiger? Zeigt es mit den Fingern: 1, 2, 3 oder 4.",
+        keys: [["1", "Täter/in"], ["2", "Mitläufer/in"], ["3", "Zuschauende"], ["4", "Verteidiger/in"]],
+        items: [["Dario erstellt den Chat und postet die Fotos.", "1"],
+          ["Jonas schickt Lach-Emojis, obwohl er es nicht lustig findet.", "2", "Mitlachen bestärkt den Täter: Er fühlt sich bestätigt."],
+          ["Selin liest alles mit und sagt nichts.", "3", "Für Täter wirkt Schweigen wie Zustimmung."],
+          ["Mehmet setzt sich in der Pause zu Elena.", "4", "Verteidiger brauchen Mut und sind oft bald selbst Ziel. Darum sind sie auf Unterstützung angewiesen."]],
+        regie: "Fall vorlesen, alle zeigen gleichzeitig, dann auflösen. Betonen: Mitläufer und Zuschauende sind die Mehrheit, sie können am meisten ändern." },
+      { k: "liste", min: 12, t: "Diskussion in Gruppen", task: "Gruppen à 4–6: Besprecht die Punkte der Reihe nach. Eine Person notiert Stichworte und am Schluss euer Fazit.",
+        points: [["Warum schickt Jonas Lach-Emojis, obwohl er es nicht lustig findet?", "Angst, selbst Opfer zu werden; dazugehören wollen; Gruppendruck."],
+          ["Was kann Jonas jetzt tun, ohne selbst zum Ziel zu werden?", "Nicht mehr reagieren, Chat verlassen, Screenshots sichern und einer erwachsenen Person zeigen, Elena privat schreiben, sich mit Mehmet zusammentun."],
+          ["Ist es «petzen», wenn jemand der Klassenlehrperson vom Chat erzählt?", "Petzen = jemanden schlechtmachen. Hilfe holen = Schaden verhindern. Bei Mobbing ist Hilfe holen richtig."],
+          ["Was bräuchte Elena jetzt am meisten?", "Nicht allein sein, gesehen werden, Erwachsene, die handeln. Und hören: Es ist nicht deine Schuld."],
+          ["Reicht es, wenn die Schule Dario bestraft?", "Strafe allein ändert die Gruppe oft nicht. Wirksam ist, wenn die ganze Klasse einbezogen wird und Mitläufer aufhören."]],
+        fazit: "Wenn wir so etwas merken, machen wir …",
+        regie: "Herumgehen und zuhören. Falls eine Gruppe meint, man könne nichts tun: «Was passiert, wenn 5 von 20 nicht mehr mitlachen?»" },
+      { k: "sammeln", min: 5, t: "Was kann ich tun?", q: "Was kann ich tun?", cols: ["Wenn ich es beobachte", "Wenn es mich trifft"],
+        hint: "Beobachten: nicht mitlachen, nichts weiterleiten, Betroffene ansprechen, sich mit anderen zusammentun, Beweise (Screenshots) sichern, Erwachsene informieren. Selbst betroffen: nicht allein bleiben, jemandem erzählen (Eltern, Lehrperson, Schulsozialarbeit, 147), Beweise sichern, blockieren und melden, nicht zurückmobben. Es ist nicht deine Schuld.",
+        regie: "Jede Gruppe nennt ihr Fazit, dann ergänzen. Hier eintippen oder an die Wandtafel schreiben." },
+      { k: "exit", min: 3, t: "Exit-Ticket", q: "Was kann ich tun, damit sich in unserer Klasse niemand so fühlt wie Elena?", sub: "Ein konkreter Satz auf dein Blatt. Das Blatt gehört dir.",
+        regie: "Nicht einsammeln. Zum Schluss 147 an die Wandtafel schreiben und sagen: Wer etwas loswerden möchte, kann nach der Lektion zu mir oder zur Klassenlehrperson kommen." },
     ] },
 ];
 const ERG_BY_ID = Object.fromEntries(ERG_TOPICS.map((t) => [t.id, t]));
@@ -5088,7 +5142,7 @@ RENDER.ergDetail = function () {
       <p style="font-size:1.1rem;margin-top:0">${esc(T.short)}</p>
       <span class="field-label">Lernziele: Die SuS können …</span>
       <ul style="margin:0">${T.goals.map((g) => `<li>${esc(g)}</li>`).join("")}</ul>
-      <p class="hint">${area.icon} ${area.name} · Lehrplan 21: ${esc(T.lp)} · ${ergMinutes(T)} Minuten · nach Einheit ${T.dossier} des ERG-Dossiers</p>
+      <p class="hint">${area.icon} ${area.name} · Lehrplan 21: ${esc(T.lp)} · ${ergMinutes(T)} Minuten · ${T.dossier ? `nach Einheit ${T.dossier} des ERG-Dossiers` : "im Stil des ERG-Dossiers"}</p>
       <p class="hint"><b>Material:</b> Beamer, Wandtafel und ein Blatt Papier pro Person. Keine Kopien nötig.</p>
     </div>
     ${T.sens ? `<div class="erg-sens"><b>⚠️ Hinweis für die Lehrperson</b><p>${esc(T.sens)}</p><p class="small">${esc(ERG_HELP)}</p></div>` : ""}
